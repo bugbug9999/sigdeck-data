@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:02:39Z",
+ "generatedAt": "2026-11-30T18:20:43Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -7,13 +7,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 66.3,
-    "vwma20": 149.5077,
-    "close": 151.96499633789062,
-    "closeVsVwmaPct": 1.64
+    "rsi": 61.1,
+    "vwma20": 149.6996,
+    "close": 151.35000610351562,
+    "closeVsVwmaPct": 1.1
    },
-   "sellTh": 60.4,
-   "candleTs": "2026-11-30T17:30:00Z",
+   "sellTh": 60.7,
+   "candleTs": "2026-11-30T18:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 150.6199951171875,
@@ -91,13 +91,13 @@
    "tf": "15m",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 73.9,
-    "vwma20": 406.4844,
-    "close": 412.0849914550781,
-    "closeVsVwmaPct": 1.38
+    "rsi": 75.3,
+    "vwma20": 407.0138,
+    "close": 413.2200012207031,
+    "closeVsVwmaPct": 1.52
    },
-   "sellTh": 71.4,
-   "candleTs": "2026-11-30T17:45:00Z",
+   "sellTh": 71.6,
+   "candleTs": "2026-11-30T18:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 391.8599853515625,
@@ -175,13 +175,13 @@
    "tf": "15m",
    "state": "ARMED",
    "indicators": {
-    "rsi": 48.2,
-    "vwma20": 356.2168,
-    "close": 354.8500061035156,
-    "closeVsVwmaPct": -0.38
+    "rsi": 46.0,
+    "vwma20": 356.1113,
+    "close": 354.4200134277344,
+    "closeVsVwmaPct": -0.47
    },
    "sellTh": 68.2,
-   "candleTs": "2026-11-30T17:45:00Z",
+   "candleTs": "2026-11-30T18:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 356.94000244140625,
@@ -259,13 +259,13 @@
    "tf": "15m",
    "state": "LONG",
    "indicators": {
-    "rsi": 51.2,
-    "vwma20": 492.436,
-    "close": 491.80999755859375,
-    "closeVsVwmaPct": -0.13
+    "rsi": 45.8,
+    "vwma20": 492.3651,
+    "close": 490.18499755859375,
+    "closeVsVwmaPct": -0.44
    },
    "sellTh": 62.8,
-   "candleTs": "2026-11-30T17:45:00Z",
+   "candleTs": "2026-11-30T18:00:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 485.3999938964844,
@@ -343,13 +343,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 62.1,
-    "vwma20": 629.6931,
-    "close": 632.5750122070312,
-    "closeVsVwmaPct": 0.46
+    "rsi": 63.2,
+    "vwma20": 629.7767,
+    "close": 633.4000244140625,
+    "closeVsVwmaPct": 0.58
    },
    "sellTh": 65.8,
-   "candleTs": "2026-11-30T17:45:00Z",
+   "candleTs": "2026-11-30T18:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 605.6300048828125,
@@ -427,13 +427,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 59.0,
-    "vwma20": 171.6618,
-    "close": 171.57000732421875,
-    "closeVsVwmaPct": -0.05
+    "rsi": 58.0,
+    "vwma20": 171.6328,
+    "close": 171.42999267578125,
+    "closeVsVwmaPct": -0.12
    },
-   "sellTh": 65.1,
-   "candleTs": "2026-11-30T17:45:00Z",
+   "sellTh": 64.8,
+   "candleTs": "2026-11-30T18:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 164.14239501953125,
@@ -512,84 +512,84 @@
    "tf": "15m",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:01:05Z"
+   "at": "2026-11-30T18:19:07Z"
   },
   {
    "symbol": "BTCUSDT",
    "tf": "1h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:01:13Z"
+   "at": "2026-11-30T18:19:16Z"
   },
   {
    "symbol": "BTCUSDT",
    "tf": "4h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:01:22Z"
+   "at": "2026-11-30T18:19:25Z"
   },
   {
    "symbol": "BTCUSDT",
    "tf": "1D",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:01:30Z"
+   "at": "2026-11-30T18:19:34Z"
   },
   {
    "symbol": "ETHUSDT",
    "tf": "15m",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:01:38Z"
+   "at": "2026-11-30T18:19:42Z"
   },
   {
    "symbol": "ETHUSDT",
    "tf": "1h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:01:47Z"
+   "at": "2026-11-30T18:19:50Z"
   },
   {
    "symbol": "ETHUSDT",
    "tf": "4h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:01:55Z"
+   "at": "2026-11-30T18:19:59Z"
   },
   {
    "symbol": "ETHUSDT",
    "tf": "1D",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:02:04Z"
+   "at": "2026-11-30T18:20:07Z"
   },
   {
    "symbol": "HYPEUSDT",
    "tf": "15m",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:02:13Z"
+   "at": "2026-11-30T18:20:16Z"
   },
   {
    "symbol": "HYPEUSDT",
    "tf": "1h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:02:22Z"
+   "at": "2026-11-30T18:20:25Z"
   },
   {
    "symbol": "HYPEUSDT",
    "tf": "4h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:02:31Z"
+   "at": "2026-11-30T18:20:34Z"
   },
   {
    "symbol": "HYPEUSDT",
    "tf": "1D",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:02:39Z"
+   "at": "2026-11-30T18:20:43Z"
   }
  ],
  "regimes": {
