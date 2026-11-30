@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:20:43Z",
+ "generatedAt": "2026-11-30T18:38:34Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -7,13 +7,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 61.1,
-    "vwma20": 149.6996,
-    "close": 151.35000610351562,
-    "closeVsVwmaPct": 1.1
+    "rsi": 59.5,
+    "vwma20": 149.7608,
+    "close": 151.1649932861328,
+    "closeVsVwmaPct": 0.94
    },
-   "sellTh": 60.7,
-   "candleTs": "2026-11-30T18:00:00Z",
+   "sellTh": 61.0,
+   "candleTs": "2026-11-30T18:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 150.6199951171875,
@@ -28,13 +28,13 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 53.1,
-    "vwma20": 148.4182,
-    "close": 152.00999450683594,
-    "closeVsVwmaPct": 2.42
+    "rsi": 51.7,
+    "vwma20": 148.2522,
+    "close": 151.1649932861328,
+    "closeVsVwmaPct": 1.96
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-30T16:30:00Z",
+   "candleTs": "2026-11-30T17:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 169.98989868164062,
@@ -49,19 +49,19 @@
    "tf": "4h",
    "state": "LONG",
    "indicators": {
-    "rsi": 42.5,
-    "vwma20": 152.697,
-    "close": 149.60000610351562,
-    "closeVsVwmaPct": -2.03
+    "rsi": 43.7,
+    "vwma20": 152.1925,
+    "close": 151.1649932861328,
+    "closeVsVwmaPct": -0.68
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-27T14:30:00Z",
+   "candleTs": "2026-11-30T14:30:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 217.55499267578125,
     "ts": "2026-10-27T13:30:00Z"
    },
-   "stale": true,
+   "stale": false,
    "regime": "BEAR"
   },
   {
@@ -91,13 +91,13 @@
    "tf": "15m",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 75.3,
-    "vwma20": 407.0138,
-    "close": 413.2200012207031,
-    "closeVsVwmaPct": 1.52
+    "rsi": 74.3,
+    "vwma20": 407.5014,
+    "close": 412.9599914550781,
+    "closeVsVwmaPct": 1.34
    },
    "sellTh": 71.6,
-   "candleTs": "2026-11-30T18:00:00Z",
+   "candleTs": "2026-11-30T18:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 391.8599853515625,
@@ -110,15 +110,15 @@
    "symbol": "TSLA",
    "market": "US",
    "tf": "1h",
-   "state": "NEUTRAL",
+   "state": "CAUTION",
    "indicators": {
-    "rsi": 69.7,
-    "vwma20": 387.8225,
-    "close": 409.5000915527344,
-    "closeVsVwmaPct": 5.59
+    "rsi": 71.5,
+    "vwma20": 389.5157,
+    "close": 412.9599914550781,
+    "closeVsVwmaPct": 6.02
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-30T16:30:00Z",
+   "candleTs": "2026-11-30T17:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 400.3599853515625,
@@ -133,19 +133,19 @@
    "tf": "4h",
    "state": "LONG",
    "indicators": {
-    "rsi": 59.0,
-    "vwma20": 380.3892,
-    "close": 399.6300048828125,
-    "closeVsVwmaPct": 5.06
+    "rsi": 63.7,
+    "vwma20": 382.3715,
+    "close": 412.9599914550781,
+    "closeVsVwmaPct": 8.0
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-27T14:30:00Z",
+   "candleTs": "2026-11-30T14:30:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 393.489990234375,
     "ts": "2026-11-11T14:30:00Z"
    },
-   "stale": true,
+   "stale": false,
    "regime": "BULL"
   },
   {
@@ -175,13 +175,13 @@
    "tf": "15m",
    "state": "ARMED",
    "indicators": {
-    "rsi": 46.0,
-    "vwma20": 356.1113,
-    "close": 354.4200134277344,
-    "closeVsVwmaPct": -0.47
+    "rsi": 50.0,
+    "vwma20": 356.0447,
+    "close": 355.1358947753906,
+    "closeVsVwmaPct": -0.26
    },
-   "sellTh": 68.2,
-   "candleTs": "2026-11-30T18:00:00Z",
+   "sellTh": 68.1,
+   "candleTs": "2026-11-30T18:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 356.94000244140625,
@@ -196,13 +196,13 @@
    "tf": "1h",
    "state": "LONG",
    "indicators": {
-    "rsi": 49.6,
-    "vwma20": 353.1852,
-    "close": 353.239990234375,
-    "closeVsVwmaPct": 0.02
+    "rsi": 53.6,
+    "vwma20": 353.3396,
+    "close": 355.1358947753906,
+    "closeVsVwmaPct": 0.51
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-30T16:30:00Z",
+   "candleTs": "2026-11-30T17:30:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 351.17779541015625,
@@ -217,19 +217,19 @@
    "tf": "4h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 63.0,
-    "vwma20": 351.3808,
-    "close": 358.75,
-    "closeVsVwmaPct": 2.1
+    "rsi": 56.1,
+    "vwma20": 351.5035,
+    "close": 355.1358947753906,
+    "closeVsVwmaPct": 1.03
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-27T14:30:00Z",
+   "candleTs": "2026-11-30T14:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 324.6499938964844,
     "ts": "2026-09-01T13:30:00Z"
    },
-   "stale": true,
+   "stale": false,
    "regime": "BULL"
   },
   {
@@ -259,13 +259,13 @@
    "tf": "15m",
    "state": "LONG",
    "indicators": {
-    "rsi": 45.8,
-    "vwma20": 492.3651,
-    "close": 490.18499755859375,
-    "closeVsVwmaPct": -0.44
+    "rsi": 44.0,
+    "vwma20": 492.2641,
+    "close": 489.6099853515625,
+    "closeVsVwmaPct": -0.54
    },
    "sellTh": 62.8,
-   "candleTs": "2026-11-30T18:00:00Z",
+   "candleTs": "2026-11-30T18:15:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 485.3999938964844,
@@ -280,13 +280,13 @@
    "tf": "1h",
    "state": "LONG",
    "indicators": {
-    "rsi": 46.7,
-    "vwma20": 490.2262,
-    "close": 490.7850036621094,
-    "closeVsVwmaPct": 0.11
+    "rsi": 45.1,
+    "vwma20": 489.7351,
+    "close": 489.6099853515625,
+    "closeVsVwmaPct": -0.03
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-30T16:30:00Z",
+   "candleTs": "2026-11-30T17:30:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 524.0650024414062,
@@ -301,19 +301,19 @@
    "tf": "4h",
    "state": "ARMED",
    "indicators": {
-    "rsi": 39.9,
-    "vwma20": 502.1601,
-    "close": 493.8500061035156,
-    "closeVsVwmaPct": -1.65
+    "rsi": 37.4,
+    "vwma20": 500.9117,
+    "close": 489.6099853515625,
+    "closeVsVwmaPct": -2.26
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-27T14:30:00Z",
+   "candleTs": "2026-11-30T14:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 555.7999877929688,
     "ts": "2026-11-04T18:30:00Z"
    },
-   "stale": true,
+   "stale": false,
    "regime": "BULL"
   },
   {
@@ -343,20 +343,20 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 63.2,
-    "vwma20": 629.7767,
-    "close": 633.4000244140625,
-    "closeVsVwmaPct": 0.58
+    "rsi": 64.5,
+    "vwma20": 629.9987,
+    "close": 634.3800048828125,
+    "closeVsVwmaPct": 0.7
    },
    "sellTh": 65.8,
-   "candleTs": "2026-11-30T18:00:00Z",
+   "candleTs": "2026-11-30T18:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 605.6300048828125,
     "ts": "2026-11-25T18:15:00Z"
    },
    "stale": false,
-   "regime": "BEAR"
+   "regime": "BULL"
   },
   {
    "symbol": "META",
@@ -364,20 +364,20 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 66.4,
-    "vwma20": 608.1255,
-    "close": 630.1849975585938,
-    "closeVsVwmaPct": 3.63
+    "rsi": 68.5,
+    "vwma20": 609.8198,
+    "close": 634.3800048828125,
+    "closeVsVwmaPct": 4.03
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-30T16:30:00Z",
+   "candleTs": "2026-11-30T17:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 630.7000122070312,
     "ts": "2026-11-27T14:30:00Z"
    },
    "stale": false,
-   "regime": "BEAR"
+   "regime": "BULL"
   },
   {
    "symbol": "META",
@@ -385,20 +385,20 @@
    "tf": "4h",
    "state": "LONG",
    "indicators": {
-    "rsi": 56.5,
-    "vwma20": 605.2022,
-    "close": 629.0,
-    "closeVsVwmaPct": 3.93
+    "rsi": 58.2,
+    "vwma20": 606.7439,
+    "close": 634.3800048828125,
+    "closeVsVwmaPct": 4.55
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-27T14:30:00Z",
+   "candleTs": "2026-11-30T14:30:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 634.8051147460938,
     "ts": "2026-11-04T14:30:00Z"
    },
-   "stale": true,
-   "regime": "BEAR"
+   "stale": false,
+   "regime": "BULL"
   },
   {
    "symbol": "META",
@@ -419,7 +419,7 @@
     "ts": "2026-11-13T14:30:00Z"
    },
    "stale": true,
-   "regime": "BEAR"
+   "regime": "BULL"
   },
   {
    "symbol": "PLTR",
@@ -427,13 +427,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 58.0,
-    "vwma20": 171.6328,
-    "close": 171.42999267578125,
-    "closeVsVwmaPct": -0.12
+    "rsi": 60.0,
+    "vwma20": 171.6288,
+    "close": 171.82000732421875,
+    "closeVsVwmaPct": 0.11
    },
-   "sellTh": 64.8,
-   "candleTs": "2026-11-30T18:00:00Z",
+   "sellTh": 64.6,
+   "candleTs": "2026-11-30T18:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 164.14239501953125,
@@ -448,13 +448,13 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 65.4,
-    "vwma20": 164.1631,
-    "close": 171.0500030517578,
-    "closeVsVwmaPct": 4.2
+    "rsi": 66.5,
+    "vwma20": 164.6061,
+    "close": 171.82000732421875,
+    "closeVsVwmaPct": 4.38
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-30T16:30:00Z",
+   "candleTs": "2026-11-30T17:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 169.55999755859375,
@@ -469,19 +469,19 @@
    "tf": "4h",
    "state": "LONG",
    "indicators": {
-    "rsi": 60.3,
-    "vwma20": 158.4544,
-    "close": 172.58819580078125,
-    "closeVsVwmaPct": 8.92
+    "rsi": 59.2,
+    "vwma20": 158.9072,
+    "close": 171.82000732421875,
+    "closeVsVwmaPct": 8.13
    },
    "sellTh": 65.0,
-   "candleTs": "2026-11-27T14:30:00Z",
+   "candleTs": "2026-11-30T14:30:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 173.57000732421875,
     "ts": "2026-11-11T14:30:00Z"
    },
-   "stale": true,
+   "stale": false,
    "regime": "BULL"
   },
   {
@@ -512,84 +512,84 @@
    "tf": "15m",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:19:07Z"
+   "at": "2026-11-30T18:37:06Z"
   },
   {
    "symbol": "BTCUSDT",
    "tf": "1h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:19:16Z"
+   "at": "2026-11-30T18:37:13Z"
   },
   {
    "symbol": "BTCUSDT",
    "tf": "4h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:19:25Z"
+   "at": "2026-11-30T18:37:21Z"
   },
   {
    "symbol": "BTCUSDT",
    "tf": "1D",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:19:34Z"
+   "at": "2026-11-30T18:37:28Z"
   },
   {
    "symbol": "ETHUSDT",
    "tf": "15m",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:19:42Z"
+   "at": "2026-11-30T18:37:36Z"
   },
   {
    "symbol": "ETHUSDT",
    "tf": "1h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:19:50Z"
+   "at": "2026-11-30T18:37:44Z"
   },
   {
    "symbol": "ETHUSDT",
    "tf": "4h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:19:59Z"
+   "at": "2026-11-30T18:37:52Z"
   },
   {
    "symbol": "ETHUSDT",
    "tf": "1D",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:20:07Z"
+   "at": "2026-11-30T18:38:00Z"
   },
   {
    "symbol": "HYPEUSDT",
    "tf": "15m",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:20:16Z"
+   "at": "2026-11-30T18:38:09Z"
   },
   {
    "symbol": "HYPEUSDT",
    "tf": "1h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:20:25Z"
+   "at": "2026-11-30T18:38:17Z"
   },
   {
    "symbol": "HYPEUSDT",
    "tf": "4h",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:20:34Z"
+   "at": "2026-11-30T18:38:25Z"
   },
   {
    "symbol": "HYPEUSDT",
    "tf": "1D",
    "code": "FETCH_FAIL",
    "detail": "HTTP Error 403: Forbidden",
-   "at": "2026-11-30T18:20:43Z"
+   "at": "2026-11-30T18:38:33Z"
   }
  ],
  "regimes": {
@@ -597,7 +597,7 @@
   "TSLA": "BULL",
   "AAPL": "BULL",
   "MSFT": "BULL",
-  "META": "BEAR",
+  "META": "BULL",
   "PLTR": "BULL"
  }
 }
