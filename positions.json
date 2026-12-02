@@ -1,28 +1,28 @@
 {
- "fetchedAt": "2026-12-02T04:37:09Z",
+ "fetchedAt": "2026-12-02T05:50:18Z",
  "positions": [],
  "totals": {},
- "error": "Unmatched IP, please check your API key's bound IP addresses.",
+ "error": "URLError [Errno 8] nodename nor servname provided, or not known",
  "aiSim": {
   "startCapital": 10000.0,
-  "equity": 4340.07,
-  "pnlPct": -56.6,
+  "equity": 4432.98,
+  "pnlPct": -55.67,
   "positions": [
    {
     "symbol": "ETHUSDT",
     "side": "LONG",
     "lev": 2.0,
     "entryPx": 1664.49,
-    "uPnl": -0.4
+    "uPnl": 0.0
    },
    {
     "symbol": "BTCUSDT",
     "side": "LONG",
     "lev": 4.0,
     "entryPx": 60835.7,
-    "uPnl": -92.51
+    "uPnl": 0.0
    }
   ],
-  "asOf": "2026-12-02T04:37:09Z"
+  "asOf": "2026-12-02T05:50:18Z"
  }
 }
