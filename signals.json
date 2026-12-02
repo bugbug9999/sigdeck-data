@@ -1,6 +1,27 @@
 {
- "generatedAt": "2026-12-02T11:06:01Z",
+ "generatedAt": "2026-12-02T11:21:57Z",
  "signals": [
+  {
+   "symbol": "NVDA",
+   "market": "US",
+   "tf": "15m",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 54.7,
+    "vwma20": 156.9394,
+    "close": 156.6699981689453,
+    "closeVsVwmaPct": -0.17
+   },
+   "sellTh": 62.1,
+   "candleTs": "2026-12-01T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 150.6199951171875,
+    "ts": "2026-11-27T17:45:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
+  },
   {
    "symbol": "NVDA",
    "market": "US",
@@ -490,13 +511,13 @@
    "tf": "15m",
    "state": "LONG",
    "indicators": {
-    "rsi": 39.0,
-    "vwma20": 60010.0981,
-    "close": 59620.3,
-    "closeVsVwmaPct": -0.65
+    "rsi": 46.1,
+    "vwma20": 60000.7411,
+    "close": 59767.4,
+    "closeVsVwmaPct": -0.39
    },
    "sellTh": 64.6,
-   "candleTs": "2026-12-02T10:45:00Z",
+   "candleTs": "2026-12-02T11:00:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 61070.1,
@@ -574,13 +595,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 41.8,
-    "vwma20": 1676.246,
-    "close": 1665.03,
-    "closeVsVwmaPct": -0.67
+    "rsi": 50.6,
+    "vwma20": 1676.0299,
+    "close": 1671.26,
+    "closeVsVwmaPct": -0.28
    },
    "sellTh": 64.0,
-   "candleTs": "2026-12-02T10:45:00Z",
+   "candleTs": "2026-12-02T11:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1686.7,
@@ -658,13 +679,13 @@
    "tf": "15m",
    "state": "LONG",
    "indicators": {
-    "rsi": 40.8,
-    "vwma20": 66.8193,
-    "close": 66.386,
-    "closeVsVwmaPct": -0.65
+    "rsi": 42.6,
+    "vwma20": 66.8059,
+    "close": 66.457,
+    "closeVsVwmaPct": -0.52
    },
    "sellTh": 68.6,
-   "candleTs": "2026-12-02T10:45:00Z",
+   "candleTs": "2026-12-02T11:00:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 67.585,
@@ -737,15 +758,7 @@
    "regime": "BEAR"
   }
  ],
- "errors": [
-  {
-   "symbol": "NVDA",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T11:04:06Z"
-  }
- ],
+ "errors": [],
  "regimes": {
   "NVDA": "BEAR",
   "TSLA": "BULL",
