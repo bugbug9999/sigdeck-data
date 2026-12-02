@@ -1,259 +1,660 @@
 {
- "generatedAt": "2026-12-02T03:01:21Z",
- "signals": [],
+ "generatedAt": "2026-12-02T03:38:42Z",
+ "signals": [
+  {
+   "symbol": "AAPL",
+   "market": "US",
+   "tf": "15m",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 47.7,
+    "vwma20": 350.7734,
+    "close": 351.19000244140625,
+    "closeVsVwmaPct": 0.12
+   },
+   "sellTh": 67.7,
+   "candleTs": "2026-12-01T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 354.7799987792969,
+    "ts": "2026-11-30T19:45:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "AAPL",
+   "market": "US",
+   "tf": "1h",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 46.1,
+    "vwma20": 353.8384,
+    "close": 351.19000244140625,
+    "closeVsVwmaPct": -0.75
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-01T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 351.17779541015625,
+    "ts": "2026-11-23T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "AAPL",
+   "market": "US",
+   "tf": "4h",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 49.7,
+    "vwma20": 350.8676,
+    "close": 351.19000244140625,
+    "closeVsVwmaPct": 0.09
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-01T18:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 324.6499938964844,
+    "ts": "2026-09-01T13:30:00Z"
+   },
+   "stale": false,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "AAPL",
+   "market": "US",
+   "tf": "1D",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 55.2,
+    "vwma20": 348.3946,
+    "close": 354.0,
+    "closeVsVwmaPct": 1.61
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-11-30T14:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 327.5,
+    "ts": "2026-07-15T13:30:00Z"
+   },
+   "stale": false,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "MSFT",
+   "market": "US",
+   "tf": "15m",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 37.4,
+    "vwma20": 475.3911,
+    "close": 475.4599914550781,
+    "closeVsVwmaPct": 0.01
+   },
+   "sellTh": 62.8,
+   "candleTs": "2026-12-01T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 485.3999938964844,
+    "ts": "2026-11-25T17:00:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "MSFT",
+   "market": "US",
+   "tf": "1h",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 33.3,
+    "vwma20": 483.6799,
+    "close": 475.4599914550781,
+    "closeVsVwmaPct": -1.7
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-01T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 524.0650024414062,
+    "ts": "2026-11-13T16:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "MSFT",
+   "market": "US",
+   "tf": "4h",
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 30.1,
+    "vwma20": 493.9112,
+    "close": 475.4599914550781,
+    "closeVsVwmaPct": -3.74
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-01T18:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 555.7999877929688,
+    "ts": "2026-11-04T18:30:00Z"
+   },
+   "stale": false,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "MSFT",
+   "market": "US",
+   "tf": "1D",
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 38.3,
+    "vwma20": 514.3643,
+    "close": 487.20001220703125,
+    "closeVsVwmaPct": -5.28
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-11-30T14:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 451.1000061035156,
+    "ts": "2026-07-30T13:30:00Z"
+   },
+   "stale": false,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "META",
+   "market": "US",
+   "tf": "15m",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 53.5,
+    "vwma20": 649.9357,
+    "close": 647.969970703125,
+    "closeVsVwmaPct": -0.3
+   },
+   "sellTh": 66.4,
+   "candleTs": "2026-12-01T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 605.6300048828125,
+    "ts": "2026-11-25T18:15:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "META",
+   "market": "US",
+   "tf": "1h",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 69.9,
+    "vwma20": 635.0471,
+    "close": 647.969970703125,
+    "closeVsVwmaPct": 2.03
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-01T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 630.7000122070312,
+    "ts": "2026-11-27T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "META",
+   "market": "US",
+   "tf": "4h",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 61.9,
+    "vwma20": 607.4462,
+    "close": 647.969970703125,
+    "closeVsVwmaPct": 6.67
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-01T18:30:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 634.8051147460938,
+    "ts": "2026-11-04T14:30:00Z"
+   },
+   "stale": false,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "META",
+   "market": "US",
+   "tf": "1D",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 51.4,
+    "vwma20": 614.7083,
+    "close": 633.469970703125,
+    "closeVsVwmaPct": 3.05
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-11-30T14:30:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 641.6900024414062,
+    "ts": "2026-11-13T14:30:00Z"
+   },
+   "stale": false,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "PLTR",
+   "market": "US",
+   "tf": "15m",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 60.1,
+    "vwma20": 180.5013,
+    "close": 180.5500030517578,
+    "closeVsVwmaPct": 0.03
+   },
+   "sellTh": 66.4,
+   "candleTs": "2026-12-01T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 164.14239501953125,
+    "ts": "2026-11-25T19:00:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "PLTR",
+   "market": "US",
+   "tf": "1h",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 69.4,
+    "vwma20": 174.2881,
+    "close": 180.5500030517578,
+    "closeVsVwmaPct": 3.59
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-01T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 169.55999755859375,
+    "ts": "2026-11-27T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "PLTR",
+   "market": "US",
+   "tf": "4h",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 65.0,
+    "vwma20": 161.0159,
+    "close": 180.5500030517578,
+    "closeVsVwmaPct": 12.13
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-01T18:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 180.5500030517578,
+    "ts": "2026-12-01T18:30:00Z"
+   },
+   "stale": false,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "PLTR",
+   "market": "US",
+   "tf": "1D",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 48.8,
+    "vwma20": 164.2744,
+    "close": 168.38999938964844,
+    "closeVsVwmaPct": 2.51
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-11-30T14:30:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 172.1699981689453,
+    "ts": "2026-11-27T14:30:00Z"
+   },
+   "stale": false,
+   "regime": "BULL"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "market": "COIN",
+   "tf": "15m",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 42.2,
+    "vwma20": 59736.3191,
+    "close": 59710.4,
+    "closeVsVwmaPct": -0.04
+   },
+   "sellTh": 64.6,
+   "candleTs": "2026-12-02T03:15:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 61070.1,
+    "ts": "2026-12-01T14:45:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "market": "COIN",
+   "tf": "1h",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 42.3,
+    "vwma20": 60693.354,
+    "close": 59766.0,
+    "closeVsVwmaPct": -1.53
+   },
+   "sellTh": 60.1,
+   "candleTs": "2026-12-02T02:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 60211.7,
+    "ts": "2026-12-01T02:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "market": "COIN",
+   "tf": "4h",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 47.2,
+    "vwma20": 59858.5477,
+    "close": 59667.1,
+    "closeVsVwmaPct": -0.32
+   },
+   "sellTh": 65.4,
+   "candleTs": "2026-12-01T20:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 75504.8,
+    "ts": "2026-11-09T12:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "market": "COIN",
+   "tf": "1D",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 28.5,
+    "vwma20": 62097.7446,
+    "close": 59667.1,
+    "closeVsVwmaPct": -3.91
+   },
+   "sellTh": 65.2,
+   "candleTs": "2026-12-01T00:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 80474.2,
+    "ts": "2026-11-04T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "market": "COIN",
+   "tf": "15m",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 43.7,
+    "vwma20": 1659.1266,
+    "close": 1662.34,
+    "closeVsVwmaPct": 0.19
+   },
+   "sellTh": 64.0,
+   "candleTs": "2026-12-02T03:15:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 1668.68,
+    "ts": "2026-12-02T02:30:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "market": "COIN",
+   "tf": "1h",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 40.3,
+    "vwma20": 1692.4288,
+    "close": 1662.43,
+    "closeVsVwmaPct": -1.77
+   },
+   "sellTh": 60.7,
+   "candleTs": "2026-12-02T02:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 1671.3,
+    "ts": "2026-11-29T18:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "market": "COIN",
+   "tf": "4h",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 47.1,
+    "vwma20": 1666.0105,
+    "close": 1662.5,
+    "closeVsVwmaPct": -0.21
+   },
+   "sellTh": 62.7,
+   "candleTs": "2026-12-01T20:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 1832.05,
+    "ts": "2026-11-17T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "market": "COIN",
+   "tf": "1D",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 29.5,
+    "vwma20": 1740.8249,
+    "close": 1662.5,
+    "closeVsVwmaPct": -4.5
+   },
+   "sellTh": 64.8,
+   "candleTs": "2026-12-01T00:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 2423.32,
+    "ts": "2026-11-04T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "HYPEUSDT",
+   "market": "COIN",
+   "tf": "15m",
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 33.5,
+    "vwma20": 67.3103,
+    "close": 66.595,
+    "closeVsVwmaPct": -1.06
+   },
+   "sellTh": 68.6,
+   "candleTs": "2026-12-02T03:15:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 66.26,
+    "ts": "2026-11-30T22:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "HYPEUSDT",
+   "market": "COIN",
+   "tf": "1h",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 37.5,
+    "vwma20": 69.2498,
+    "close": 66.769,
+    "closeVsVwmaPct": -3.58
+   },
+   "sellTh": 61.5,
+   "candleTs": "2026-12-02T02:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 61.043,
+    "ts": "2026-11-25T19:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "HYPEUSDT",
+   "market": "COIN",
+   "tf": "4h",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 57.2,
+    "vwma20": 66.6304,
+    "close": 67.736,
+    "closeVsVwmaPct": 1.66
+   },
+   "sellTh": 66.2,
+   "candleTs": "2026-12-01T20:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 67.289,
+    "ts": "2026-11-30T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "HYPEUSDT",
+   "market": "COIN",
+   "tf": "1D",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 48.5,
+    "vwma20": 65.4571,
+    "close": 67.736,
+    "closeVsVwmaPct": 3.48
+   },
+   "sellTh": 66.4,
+   "candleTs": "2026-12-01T00:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 65.913,
+    "ts": "2026-11-29T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  }
+ ],
  "errors": [
   {
    "symbol": "NVDA",
    "tf": "15m",
    "code": "FETCH_FAIL",
    "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:05:54Z"
+   "at": "2026-12-02T03:19:56Z"
   },
   {
    "symbol": "NVDA",
    "tf": "1h",
    "code": "FETCH_FAIL",
    "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:07:29Z"
+   "at": "2026-12-02T03:21:31Z"
   },
   {
    "symbol": "NVDA",
    "tf": "4h",
    "code": "FETCH_FAIL",
    "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:09:04Z"
+   "at": "2026-12-02T03:23:06Z"
   },
   {
    "symbol": "NVDA",
    "tf": "1D",
    "code": "FETCH_FAIL",
    "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:10:39Z"
+   "at": "2026-12-02T03:24:41Z"
   },
   {
    "symbol": "TSLA",
    "tf": "15m",
    "code": "FETCH_FAIL",
    "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:12:14Z"
+   "at": "2026-12-02T03:26:16Z"
   },
   {
    "symbol": "TSLA",
    "tf": "1h",
    "code": "FETCH_FAIL",
    "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:13:49Z"
+   "at": "2026-12-02T03:27:51Z"
   },
   {
    "symbol": "TSLA",
    "tf": "4h",
    "code": "FETCH_FAIL",
    "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:15:24Z"
+   "at": "2026-12-02T03:29:26Z"
   },
   {
    "symbol": "TSLA",
    "tf": "1D",
    "code": "FETCH_FAIL",
    "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:16:59Z"
-  },
-  {
-   "symbol": "AAPL",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:18:34Z"
-  },
-  {
-   "symbol": "AAPL",
-   "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:20:09Z"
-  },
-  {
-   "symbol": "AAPL",
-   "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:21:44Z"
-  },
-  {
-   "symbol": "AAPL",
-   "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:23:19Z"
-  },
-  {
-   "symbol": "MSFT",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:24:54Z"
-  },
-  {
-   "symbol": "MSFT",
-   "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:26:29Z"
-  },
-  {
-   "symbol": "MSFT",
-   "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:28:04Z"
-  },
-  {
-   "symbol": "MSFT",
-   "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:29:39Z"
-  },
-  {
-   "symbol": "META",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:31:14Z"
-  },
-  {
-   "symbol": "META",
-   "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:32:49Z"
-  },
-  {
-   "symbol": "META",
-   "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:34:24Z"
-  },
-  {
-   "symbol": "META",
-   "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:35:59Z"
-  },
-  {
-   "symbol": "PLTR",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:37:34Z"
-  },
-  {
-   "symbol": "PLTR",
-   "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:39:10Z"
-  },
-  {
-   "symbol": "PLTR",
-   "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:40:45Z"
-  },
-  {
-   "symbol": "PLTR",
-   "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:42:20Z"
-  },
-  {
-   "symbol": "BTCUSDT",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:43:55Z"
-  },
-  {
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:45:30Z"
-  },
-  {
-   "symbol": "BTCUSDT",
-   "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:47:05Z"
-  },
-  {
-   "symbol": "BTCUSDT",
-   "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:48:40Z"
-  },
-  {
-   "symbol": "ETHUSDT",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:50:15Z"
-  },
-  {
-   "symbol": "ETHUSDT",
-   "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:51:50Z"
-  },
-  {
-   "symbol": "ETHUSDT",
-   "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:53:25Z"
-  },
-  {
-   "symbol": "ETHUSDT",
-   "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:55:00Z"
-  },
-  {
-   "symbol": "HYPEUSDT",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:56:36Z"
-  },
-  {
-   "symbol": "HYPEUSDT",
-   "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:58:11Z"
-  },
-  {
-   "symbol": "HYPEUSDT",
-   "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T02:59:46Z"
-  },
-  {
-   "symbol": "HYPEUSDT",
-   "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-02T03:01:21Z"
+   "at": "2026-12-02T03:31:01Z"
   }
  ],
- "regimes": {}
+ "regimes": {
+  "AAPL": "BULL",
+  "MSFT": "BULL",
+  "META": "BULL",
+  "PLTR": "BULL",
+  "BTCUSDT": "BEAR",
+  "ETHUSDT": "BEAR",
+  "HYPEUSDT": "BEAR"
+ }
 }
