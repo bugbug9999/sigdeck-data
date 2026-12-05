@@ -1,13 +1,72 @@
 {
- "fetchedAt": "2026-12-05T16:08:43Z",
+ "fetchedAt": "2026-12-05T16:24:11Z",
  "positions": [],
- "totals": {},
- "error": "Unmatched IP, please check your API key's bound IP addresses.",
+ "totals": {
+  "uPnl": 0
+ },
+ "equity": {
+  "totalEquity": 192005.09,
+  "usdtBalance": 30.91,
+  "usdtEquity": 30.91
+ },
+ "stats": {
+  "d7": {
+   "trades": 0,
+   "wins": 0,
+   "winRate": null,
+   "pnl": 0
+  },
+  "d30": {
+   "trades": 2,
+   "wins": 0,
+   "winRate": 0.0,
+   "pnl": -6103.86
+  }
+ },
+ "recentClosed": [
+  {
+   "symbol": "HYPEUSDT",
+   "side": "LONG",
+   "pnl": -2003.49,
+   "ts": "2026-11-13T04:05:16Z",
+   "entry": 78.641,
+   "exit": 70.87
+  },
+  {
+   "symbol": "ETHUSDT",
+   "side": "LONG",
+   "pnl": -4100.37,
+   "ts": "2026-11-13T04:05:04Z",
+   "entry": 2242.32,
+   "exit": 1938.69
+  }
+ ],
+ "realTrades": {
+  "HYPEUSDT": [
+   {
+    "side": "LONG",
+    "pnl": -2003.49,
+    "ts": "2026-11-13T04:05:16Z",
+    "entry": 78.641,
+    "exit": 70.87
+   }
+  ],
+  "ETHUSDT": [
+   {
+    "side": "LONG",
+    "pnl": -4100.37,
+    "ts": "2026-11-13T04:05:04Z",
+    "entry": 2242.32,
+    "exit": 1938.69
+   }
+  ]
+ },
+ "error": null,
  "aiSim": {
   "startCapital": 10000.0,
   "equity": 4009.58,
   "pnlPct": -59.9,
   "positions": [],
-  "asOf": "2026-12-05T16:08:43Z"
+  "asOf": "2026-12-05T16:24:11Z"
  }
 }
