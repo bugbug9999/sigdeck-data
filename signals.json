@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:17:38Z",
+ "generatedAt": "2026-12-09T16:33:12Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -7,13 +7,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 62.9,
-    "vwma20": 131.6532,
-    "close": 133.35989379882812,
-    "closeVsVwmaPct": 1.3
+    "rsi": 60.0,
+    "vwma20": 131.7005,
+    "close": 133.0050048828125,
+    "closeVsVwmaPct": 0.99
    },
-   "sellTh": 59.6,
-   "candleTs": "2026-12-09T16:00:00Z",
+   "sellTh": 59.7,
+   "candleTs": "2026-12-09T16:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 132.52000427246094,
@@ -26,19 +26,19 @@
    "symbol": "NVDA",
    "market": "US",
    "tf": "1h",
-   "state": "ARMED",
+   "state": "LONG",
    "indicators": {
-    "rsi": 39.3,
-    "vwma20": 131.9559,
-    "close": 131.89649963378906,
-    "closeVsVwmaPct": -0.05
+    "rsi": 43.0,
+    "vwma20": 131.6908,
+    "close": 133.0050048828125,
+    "closeVsVwmaPct": 1.0
    },
    "sellTh": 65.0,
-   "candleTs": "2026-12-09T14:30:00Z",
+   "candleTs": "2026-12-09T15:30:00Z",
    "lastEvent": {
-    "type": "EXIT",
-    "price": 169.98989868164062,
-    "ts": "2026-11-23T14:30:00Z"
+    "type": "ENTRY",
+    "price": 133.0050048828125,
+    "ts": "2026-12-09T15:30:00Z"
    },
    "stale": false,
    "regime": "BEAR"
@@ -91,13 +91,13 @@
    "tf": "15m",
    "state": "LONG",
    "indicators": {
-    "rsi": 43.1,
-    "vwma20": 360.7529,
-    "close": 358.44378662109375,
-    "closeVsVwmaPct": -0.64
+    "rsi": 39.7,
+    "vwma20": 360.7495,
+    "close": 357.0299072265625,
+    "closeVsVwmaPct": -1.03
    },
    "sellTh": 70.5,
-   "candleTs": "2026-12-09T16:00:00Z",
+   "candleTs": "2026-12-09T16:15:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 412.05999755859375,
@@ -112,13 +112,13 @@
    "tf": "1h",
    "state": "ARMED",
    "indicators": {
-    "rsi": 27.4,
-    "vwma20": 368.8931,
-    "close": 357.8951110839844,
-    "closeVsVwmaPct": -2.98
+    "rsi": 26.9,
+    "vwma20": 367.6794,
+    "close": 357.0299072265625,
+    "closeVsVwmaPct": -2.9
    },
    "sellTh": 65.0,
-   "candleTs": "2026-12-09T14:30:00Z",
+   "candleTs": "2026-12-09T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 400.3599853515625,
@@ -175,13 +175,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 52.3,
-    "vwma20": 352.795,
-    "close": 352.260009765625,
-    "closeVsVwmaPct": -0.15
+    "rsi": 50.8,
+    "vwma20": 352.7925,
+    "close": 352.0274963378906,
+    "closeVsVwmaPct": -0.22
    },
    "sellTh": 66.4,
-   "candleTs": "2026-12-09T16:00:00Z",
+   "candleTs": "2026-12-09T16:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 352.2275085449219,
@@ -196,13 +196,13 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 56.0,
-    "vwma20": 349.7034,
-    "close": 351.8017883300781,
-    "closeVsVwmaPct": 0.6
+    "rsi": 56.7,
+    "vwma20": 349.8297,
+    "close": 352.0274963378906,
+    "closeVsVwmaPct": 0.63
    },
    "sellTh": 65.0,
-   "candleTs": "2026-12-09T14:30:00Z",
+   "candleTs": "2026-12-09T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 354.0299987792969,
@@ -259,13 +259,13 @@
    "tf": "15m",
    "state": "ARMED",
    "indicators": {
-    "rsi": 33.2,
-    "vwma20": 470.2734,
-    "close": 460.2869873046875,
-    "closeVsVwmaPct": -2.12
+    "rsi": 31.3,
+    "vwma20": 469.6788,
+    "close": 458.9800109863281,
+    "closeVsVwmaPct": -2.28
    },
    "sellTh": 63.1,
-   "candleTs": "2026-12-09T16:00:00Z",
+   "candleTs": "2026-12-09T16:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 458.6950988769531,
@@ -280,13 +280,13 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 44.6,
-    "vwma20": 460.82,
-    "close": 460.6214904785156,
-    "closeVsVwmaPct": -0.04
+    "rsi": 43.1,
+    "vwma20": 461.0572,
+    "close": 458.9800109863281,
+    "closeVsVwmaPct": -0.45
    },
    "sellTh": 65.0,
-   "candleTs": "2026-12-09T14:30:00Z",
+   "candleTs": "2026-12-09T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 475.67999267578125,
@@ -341,15 +341,15 @@
    "symbol": "META",
    "market": "US",
    "tf": "15m",
-   "state": "NEUTRAL",
+   "state": "ARMED",
    "indicators": {
-    "rsi": 35.2,
-    "vwma20": 661.076,
-    "close": 652.8400268554688,
-    "closeVsVwmaPct": -1.25
+    "rsi": 33.0,
+    "vwma20": 660.6151,
+    "close": 651.4650268554688,
+    "closeVsVwmaPct": -1.39
    },
    "sellTh": 66.4,
-   "candleTs": "2026-12-09T16:00:00Z",
+   "candleTs": "2026-12-09T16:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 645.0,
@@ -364,13 +364,13 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 56.4,
-    "vwma20": 652.3717,
-    "close": 655.7000122070312,
-    "closeVsVwmaPct": 0.51
+    "rsi": 52.1,
+    "vwma20": 653.0304,
+    "close": 651.4650268554688,
+    "closeVsVwmaPct": -0.24
    },
    "sellTh": 65.0,
-   "candleTs": "2026-12-09T14:30:00Z",
+   "candleTs": "2026-12-09T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 630.7000122070312,
@@ -427,13 +427,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 64.1,
-    "vwma20": 185.78,
-    "close": 187.39999389648438,
-    "closeVsVwmaPct": 0.87
+    "rsi": 64.6,
+    "vwma20": 185.8796,
+    "close": 187.50999450683594,
+    "closeVsVwmaPct": 0.88
    },
    "sellTh": 68.4,
-   "candleTs": "2026-12-09T16:00:00Z",
+   "candleTs": "2026-12-09T16:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 182.63499450683594,
@@ -448,13 +448,13 @@
    "tf": "1h",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 70.0,
-    "vwma20": 181.2189,
-    "close": 186.23500061035156,
-    "closeVsVwmaPct": 2.77
+    "rsi": 72.6,
+    "vwma20": 181.629,
+    "close": 187.50999450683594,
+    "closeVsVwmaPct": 3.24
    },
    "sellTh": 65.0,
-   "candleTs": "2026-12-09T14:30:00Z",
+   "candleTs": "2026-12-09T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 169.55999755859375,
@@ -511,13 +511,13 @@
    "tf": "15m",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 80.1,
-    "vwma20": 49897.558,
-    "close": 50636.4,
-    "closeVsVwmaPct": 1.48
+    "rsi": 80.2,
+    "vwma20": 49953.453,
+    "close": 50647.5,
+    "closeVsVwmaPct": 1.39
    },
-   "sellTh": 62.6,
-   "candleTs": "2026-12-09T16:00:00Z",
+   "sellTh": 62.7,
+   "candleTs": "2026-12-09T16:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 47539.1,
@@ -593,15 +593,15 @@
    "symbol": "ETHUSDT",
    "market": "COIN",
    "tf": "15m",
-   "state": "CAUTION",
+   "state": "NEUTRAL",
    "indicators": {
-    "rsi": 79.0,
-    "vwma20": 1500.5032,
-    "close": 1523.62,
-    "closeVsVwmaPct": 1.54
+    "rsi": 68.4,
+    "vwma20": 1502.4452,
+    "close": 1512.66,
+    "closeVsVwmaPct": 0.68
    },
    "sellTh": 65.1,
-   "candleTs": "2026-12-09T16:00:00Z",
+   "candleTs": "2026-12-09T16:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1438.91,
@@ -679,13 +679,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 66.2,
-    "vwma20": 63.6811,
-    "close": 63.838,
-    "closeVsVwmaPct": 0.25
+    "rsi": 59.0,
+    "vwma20": 63.7175,
+    "close": 63.443,
+    "closeVsVwmaPct": -0.43
    },
    "sellTh": 63.9,
-   "candleTs": "2026-12-09T16:00:00Z",
+   "candleTs": "2026-12-09T16:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 60.024,
