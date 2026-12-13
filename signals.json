@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T06:30:14Z",
+ "generatedAt": "2026-12-13T06:45:45Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -511,13 +511,13 @@
    "tf": "15m",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 76.1,
-    "vwma20": 48218.733,
-    "close": 48553.3,
-    "closeVsVwmaPct": 0.69
+    "rsi": 71.0,
+    "vwma20": 48276.3277,
+    "close": 48490.4,
+    "closeVsVwmaPct": 0.44
    },
-   "sellTh": 67.2,
-   "candleTs": "2026-12-13T06:15:00Z",
+   "sellTh": 67.4,
+   "candleTs": "2026-12-13T06:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 48408.3,
@@ -592,6 +592,27 @@
   {
    "symbol": "ETHUSDT",
    "market": "COIN",
+   "tf": "15m",
+   "state": "CAUTION",
+   "indicators": {
+    "rsi": 76.0,
+    "vwma20": 1481.2335,
+    "close": 1489.16,
+    "closeVsVwmaPct": 0.54
+   },
+   "sellTh": 65.8,
+   "candleTs": "2026-12-13T06:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 1472.42,
+    "ts": "2026-12-13T03:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "market": "COIN",
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
@@ -658,13 +679,13 @@
    "tf": "15m",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 82.3,
-    "vwma20": 60.8267,
-    "close": 61.825,
-    "closeVsVwmaPct": 1.64
+    "rsi": 82.7,
+    "vwma20": 60.8681,
+    "close": 61.872,
+    "closeVsVwmaPct": 1.65
    },
-   "sellTh": 64.8,
-   "candleTs": "2026-12-13T06:15:00Z",
+   "sellTh": 64.9,
+   "candleTs": "2026-12-13T06:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 60.271,
@@ -737,15 +758,7 @@
    "regime": "BEAR"
   }
  ],
- "errors": [
-  {
-   "symbol": "ETHUSDT",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "bybit 10006 Too many visits. Exceeded the API Rate Limit.",
-   "at": "2026-12-13T06:30:11Z"
-  }
- ],
+ "errors": [],
  "regimes": {
   "NVDA": "BEAR",
   "TSLA": "BEAR",
