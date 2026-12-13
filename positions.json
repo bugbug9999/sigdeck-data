@@ -1,11 +1,11 @@
 {
- "fetchedAt": "2026-12-13T03:55:28Z",
+ "fetchedAt": "2026-12-13T04:10:56Z",
  "positions": [],
  "totals": {
   "uPnl": 0
  },
  "equity": {
-  "totalEquity": 215896.16,
+  "totalEquity": 215748.81,
   "usdtBalance": 30.91,
   "usdtEquity": 30.91
  },
@@ -17,56 +17,20 @@
    "pnl": 0
   },
   "d30": {
-   "trades": 2,
+   "trades": 0,
    "wins": 0,
-   "winRate": 0.0,
-   "pnl": -6103.86
+   "winRate": null,
+   "pnl": 0
   }
  },
- "recentClosed": [
-  {
-   "symbol": "HYPEUSDT",
-   "side": "LONG",
-   "pnl": -2003.49,
-   "ts": "2026-11-13T04:05:16Z",
-   "entry": 78.641,
-   "exit": 70.87
-  },
-  {
-   "symbol": "ETHUSDT",
-   "side": "LONG",
-   "pnl": -4100.37,
-   "ts": "2026-11-13T04:05:04Z",
-   "entry": 2242.32,
-   "exit": 1938.69
-  }
- ],
- "realTrades": {
-  "HYPEUSDT": [
-   {
-    "side": "LONG",
-    "pnl": -2003.49,
-    "ts": "2026-11-13T04:05:16Z",
-    "entry": 78.641,
-    "exit": 70.87
-   }
-  ],
-  "ETHUSDT": [
-   {
-    "side": "LONG",
-    "pnl": -4100.37,
-    "ts": "2026-11-13T04:05:04Z",
-    "entry": 2242.32,
-    "exit": 1938.69
-   }
-  ]
- },
+ "recentClosed": [],
+ "realTrades": {},
  "error": null,
  "aiSim": {
   "startCapital": 10000.0,
   "equity": 4060.27,
   "pnlPct": -59.4,
   "positions": [],
-  "asOf": "2026-12-13T03:55:28Z"
+  "asOf": "2026-12-13T04:10:56Z"
  }
 }
