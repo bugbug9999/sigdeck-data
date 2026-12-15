@@ -1,259 +1,760 @@
 {
- "generatedAt": "2026-12-15T09:19:57Z",
- "signals": [],
- "errors": [
+ "generatedAt": "2026-12-15T09:35:18Z",
+ "signals": [
   {
    "symbol": "NVDA",
+   "market": "US",
    "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:01Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 29.5,
+    "vwma20": 125.4728,
+    "close": 123.62000274658203,
+    "closeVsVwmaPct": -1.48
+   },
+   "sellTh": 59.6,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 127.99500274658203,
+    "ts": "2026-12-11T18:00:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "NVDA",
+   "market": "US",
    "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:06Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 35.1,
+    "vwma20": 126.4837,
+    "close": 123.62000274658203,
+    "closeVsVwmaPct": -2.26
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 133.0050048828125,
+    "ts": "2026-12-09T15:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "NVDA",
+   "market": "US",
    "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:11Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 30.9,
+    "vwma20": 136.568,
+    "close": 123.62000274658203,
+    "closeVsVwmaPct": -9.48
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T18:30:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 217.55499267578125,
+    "ts": "2026-10-27T13:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "NVDA",
+   "market": "US",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:16Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 32.6,
+    "vwma20": 146.5949,
+    "close": 127.52999877929688,
+    "closeVsVwmaPct": -13.01
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-11T14:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 196.50999450683594,
+    "ts": "2026-04-14T13:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "TSLA",
+   "market": "US",
    "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:21Z"
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 51.6,
+    "vwma20": 364.1125,
+    "close": 362.57000732421875,
+    "closeVsVwmaPct": -0.42
+   },
+   "sellTh": 71.4,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 367.9798889160156,
+    "ts": "2026-12-14T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "TSLA",
+   "market": "US",
    "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:26Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 55.2,
+    "vwma20": 355.3666,
+    "close": 362.57000732421875,
+    "closeVsVwmaPct": 2.03
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 364.82000732421875,
+    "ts": "2026-12-14T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "TSLA",
+   "market": "US",
    "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:31Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 43.0,
+    "vwma20": 377.1908,
+    "close": 362.57000732421875,
+    "closeVsVwmaPct": -3.88
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T18:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 422.80499267578125,
+    "ts": "2026-12-01T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "TSLA",
+   "market": "US",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:36Z"
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 38.6,
+    "vwma20": 381.8107,
+    "close": 349.1700134277344,
+    "closeVsVwmaPct": -8.55
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-11T14:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 407.4599914550781,
+    "ts": "2026-10-27T13:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "AAPL",
+   "market": "US",
    "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:41Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 35.9,
+    "vwma20": 333.1454,
+    "close": 332.6700134277344,
+    "closeVsVwmaPct": -0.14
+   },
+   "sellTh": 64.6,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 350.4472961425781,
+    "ts": "2026-12-09T20:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "AAPL",
+   "market": "US",
    "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:46Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 26.8,
+    "vwma20": 337.6894,
+    "close": 332.6700134277344,
+    "closeVsVwmaPct": -1.49
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 354.0299987792969,
+    "ts": "2026-12-08T20:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "AAPL",
+   "market": "US",
    "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:51Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 28.6,
+    "vwma20": 345.3674,
+    "close": 332.6700134277344,
+    "closeVsVwmaPct": -3.68
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T18:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 324.6499938964844,
+    "ts": "2026-09-01T13:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "AAPL",
+   "market": "US",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:17:56Z"
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 40.6,
+    "vwma20": 349.9951,
+    "close": 338.6499938964844,
+    "closeVsVwmaPct": -3.24
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-11T14:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 327.5,
+    "ts": "2026-07-15T13:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "MSFT",
+   "market": "US",
    "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:01Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 23.9,
+    "vwma20": 431.4894,
+    "close": 428.19000244140625,
+    "closeVsVwmaPct": -0.76
+   },
+   "sellTh": 59.6,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 457.8500061035156,
+    "ts": "2026-12-09T20:45:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "MSFT",
+   "market": "US",
    "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:06Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 22.4,
+    "vwma20": 438.2049,
+    "close": 428.19000244140625,
+    "closeVsVwmaPct": -2.29
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 475.67999267578125,
+    "ts": "2026-12-08T18:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "MSFT",
+   "market": "US",
    "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:11Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 25.8,
+    "vwma20": 457.946,
+    "close": 428.19000244140625,
+    "closeVsVwmaPct": -6.5
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T18:30:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 476.8800048828125,
+    "ts": "2026-12-08T18:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "MSFT",
+   "market": "US",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:16Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 31.8,
+    "vwma20": 482.369,
+    "close": 439.9100036621094,
+    "closeVsVwmaPct": -8.8
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-11T14:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 451.1000061035156,
+    "ts": "2026-07-30T13:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
   },
   {
    "symbol": "META",
+   "market": "US",
    "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:21Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 34.3,
+    "vwma20": 664.0683,
+    "close": 659.1400146484375,
+    "closeVsVwmaPct": -0.74
+   },
+   "sellTh": 67.4,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 668.1599731445312,
+    "ts": "2026-12-10T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "META",
+   "market": "US",
    "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:26Z"
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 46.6,
+    "vwma20": 671.838,
+    "close": 659.1400146484375,
+    "closeVsVwmaPct": -1.89
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 630.7000122070312,
+    "ts": "2026-11-27T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "META",
+   "market": "US",
    "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:31Z"
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 54.8,
+    "vwma20": 653.7751,
+    "close": 659.1400146484375,
+    "closeVsVwmaPct": 0.82
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T18:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 666.739990234375,
+    "ts": "2026-12-08T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "META",
+   "market": "US",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:36Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 62.5,
+    "vwma20": 627.3015,
+    "close": 687.3400268554688,
+    "closeVsVwmaPct": 9.57
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-11T14:30:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 641.6900024414062,
+    "ts": "2026-11-13T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "PLTR",
+   "market": "US",
    "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:41Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 39.0,
+    "vwma20": 177.3787,
+    "close": 175.88999938964844,
+    "closeVsVwmaPct": -0.84
+   },
+   "sellTh": 68.4,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 179.72500610351562,
+    "ts": "2026-12-11T16:15:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "PLTR",
+   "market": "US",
    "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:46Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 37.3,
+    "vwma20": 179.5516,
+    "close": 175.88999938964844,
+    "closeVsVwmaPct": -2.04
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 169.55999755859375,
+    "ts": "2026-11-27T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "PLTR",
+   "market": "US",
    "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:51Z"
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 47.9,
+    "vwma20": 181.2987,
+    "close": 175.88999938964844,
+    "closeVsVwmaPct": -2.98
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-14T18:30:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 180.5500030517578,
+    "ts": "2026-12-01T18:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "PLTR",
+   "market": "US",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:18:56Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 53.3,
+    "vwma20": 168.1309,
+    "close": 179.8300018310547,
+    "closeVsVwmaPct": 6.96
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-11T14:30:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 172.1699981689453,
+    "ts": "2026-11-27T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BULL"
   },
   {
    "symbol": "BTCUSDT",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:01Z"
-  },
-  {
-   "symbol": "BTCUSDT",
+   "market": "COIN",
    "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:06Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 34.3,
+    "vwma20": 45263.0206,
+    "close": 44560.0,
+    "closeVsVwmaPct": -1.55
+   },
+   "sellTh": 61.7,
+   "candleTs": "2026-12-15T08:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 47732.9,
+    "ts": "2026-12-12T12:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "BTCUSDT",
+   "market": "COIN",
    "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:11Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 26.4,
+    "vwma20": 46620.9411,
+    "close": 44103.8,
+    "closeVsVwmaPct": -5.4
+   },
+   "sellTh": 59.3,
+   "candleTs": "2026-12-15T04:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 75504.8,
+    "ts": "2026-11-09T12:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "BTCUSDT",
+   "market": "COIN",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:16Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 29.4,
+    "vwma20": 50818.9786,
+    "close": 45718.9,
+    "closeVsVwmaPct": -10.04
+   },
+   "sellTh": 65.2,
+   "candleTs": "2026-12-14T00:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 80474.2,
+    "ts": "2026-11-04T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "ETHUSDT",
+   "market": "COIN",
    "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:21Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 49.1,
+    "vwma20": 1366.8096,
+    "close": 1372.75,
+    "closeVsVwmaPct": 0.43
+   },
+   "sellTh": 62.7,
+   "candleTs": "2026-12-15T09:15:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 1480.9,
+    "ts": "2026-12-13T13:30:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "ETHUSDT",
+   "market": "COIN",
    "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:26Z"
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 29.1,
+    "vwma20": 1400.4758,
+    "close": 1367.95,
+    "closeVsVwmaPct": -2.32
+   },
+   "sellTh": 61.1,
+   "candleTs": "2026-12-15T08:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 1467.25,
+    "ts": "2026-12-12T13:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "ETHUSDT",
+   "market": "COIN",
    "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:31Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 29.8,
+    "vwma20": 1440.1531,
+    "close": 1364.33,
+    "closeVsVwmaPct": -5.26
+   },
+   "sellTh": 58.4,
+   "candleTs": "2026-12-15T04:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 1832.05,
+    "ts": "2026-11-17T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "ETHUSDT",
+   "market": "COIN",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:36Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 30.9,
+    "vwma20": 1515.6387,
+    "close": 1383.68,
+    "closeVsVwmaPct": -8.71
+   },
+   "sellTh": 64.8,
+   "candleTs": "2026-12-14T00:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 2423.32,
+    "ts": "2026-11-04T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "HYPEUSDT",
+   "market": "COIN",
    "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:41Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 50.1,
+    "vwma20": 59.9518,
+    "close": 60.124,
+    "closeVsVwmaPct": 0.29
+   },
+   "sellTh": 64.6,
+   "candleTs": "2026-12-15T09:15:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 61.304,
+    "ts": "2026-12-15T02:15:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "HYPEUSDT",
+   "market": "COIN",
    "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:46Z"
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 40.0,
+    "vwma20": 61.2254,
+    "close": 59.866,
+    "closeVsVwmaPct": -2.22
+   },
+   "sellTh": 62.5,
+   "candleTs": "2026-12-15T08:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 60.985,
+    "ts": "2026-12-13T04:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "HYPEUSDT",
+   "market": "COIN",
    "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:52Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 42.5,
+    "vwma20": 60.9895,
+    "close": 59.498,
+    "closeVsVwmaPct": -2.45
+   },
+   "sellTh": 61.9,
+   "candleTs": "2026-12-15T04:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 65.485,
+    "ts": "2026-12-03T12:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   },
   {
    "symbol": "HYPEUSDT",
+   "market": "COIN",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-15T09:19:57Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 44.9,
+    "vwma20": 62.5337,
+    "close": 60.933,
+    "closeVsVwmaPct": -2.56
+   },
+   "sellTh": 66.4,
+   "candleTs": "2026-12-14T00:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 65.913,
+    "ts": "2026-11-29T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   }
  ],
- "regimes": {}
+ "errors": [
+  {
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "code": "FETCH_FAIL",
+   "detail": "bybit 10006 Too many visits. Exceeded the API Rate Limit.",
+   "at": "2026-12-15T09:35:12Z"
+  }
+ ],
+ "regimes": {
+  "NVDA": "BEAR",
+  "TSLA": "BEAR",
+  "AAPL": "BULL",
+  "MSFT": "BEAR",
+  "META": "BULL",
+  "PLTR": "BULL",
+  "BTCUSDT": "BEAR",
+  "ETHUSDT": "BEAR",
+  "HYPEUSDT": "BEAR"
+ }
 }
