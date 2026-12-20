@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:29:54Z",
+ "generatedAt": "2026-12-20T22:45:23Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -511,13 +511,13 @@
    "tf": "15m",
    "state": "ARMED",
    "indicators": {
-    "rsi": 40.2,
-    "vwma20": 46596.7605,
-    "close": 46413.3,
-    "closeVsVwmaPct": -0.39
+    "rsi": 30.8,
+    "vwma20": 46463.883,
+    "close": 46086.2,
+    "closeVsVwmaPct": -0.81
    },
    "sellTh": 64.4,
-   "candleTs": "2026-12-20T22:00:00Z",
+   "candleTs": "2026-12-20T22:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 47085.2,
@@ -595,38 +595,17 @@
    "tf": "15m",
    "state": "LONG",
    "indicators": {
-    "rsi": 41.7,
-    "vwma20": 1546.4338,
-    "close": 1538.82,
-    "closeVsVwmaPct": -0.49
+    "rsi": 31.5,
+    "vwma20": 1541.4649,
+    "close": 1526.01,
+    "closeVsVwmaPct": -1.0
    },
    "sellTh": 69.5,
-   "candleTs": "2026-12-20T22:00:00Z",
+   "candleTs": "2026-12-20T22:30:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 1547.18,
     "ts": "2026-12-20T17:00:00Z"
-   },
-   "stale": false,
-   "regime": "BEAR"
-  },
-  {
-   "symbol": "ETHUSDT",
-   "market": "COIN",
-   "tf": "1h",
-   "state": "NEUTRAL",
-   "indicators": {
-    "rsi": 44.6,
-    "vwma20": 1543.9345,
-    "close": 1536.28,
-    "closeVsVwmaPct": -0.5
-   },
-   "sellTh": 64.0,
-   "candleTs": "2026-12-20T21:00:00Z",
-   "lastEvent": {
-    "type": "EXIT",
-    "price": 1396.63,
-    "ts": "2026-12-17T03:00:00Z"
    },
    "stale": false,
    "regime": "BEAR"
@@ -679,13 +658,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 52.1,
-    "vwma20": 67.0158,
-    "close": 66.941,
-    "closeVsVwmaPct": -0.11
+    "rsi": 44.8,
+    "vwma20": 66.951,
+    "close": 66.368,
+    "closeVsVwmaPct": -0.87
    },
    "sellTh": 63.9,
-   "candleTs": "2026-12-20T22:00:00Z",
+   "candleTs": "2026-12-20T22:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 66.747,
@@ -758,7 +737,15 @@
    "regime": "BEAR"
   }
  ],
- "errors": [],
+ "errors": [
+  {
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "code": "FETCH_FAIL",
+   "detail": "bybit 10006 Too many visits. Exceeded the API Rate Limit.",
+   "at": "2026-12-20T22:45:20Z"
+  }
+ ],
  "regimes": {
   "NVDA": "BEAR",
   "TSLA": "BULL",
