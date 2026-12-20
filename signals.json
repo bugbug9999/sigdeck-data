@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:04:30Z",
+ "generatedAt": "2026-12-20T17:20:00Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -511,13 +511,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 57.1,
-    "vwma20": 46659.8062,
-    "close": 46731.5,
-    "closeVsVwmaPct": 0.15
+    "rsi": 59.2,
+    "vwma20": 46667.5598,
+    "close": 46808.1,
+    "closeVsVwmaPct": 0.3
    },
    "sellTh": 64.4,
-   "candleTs": "2026-12-20T16:45:00Z",
+   "candleTs": "2026-12-20T17:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 47085.2,
@@ -593,19 +593,19 @@
    "symbol": "ETHUSDT",
    "market": "COIN",
    "tf": "15m",
-   "state": "ARMED",
+   "state": "LONG",
    "indicators": {
-    "rsi": 49.8,
-    "vwma20": 1545.6243,
-    "close": 1542.88,
-    "closeVsVwmaPct": -0.18
+    "rsi": 54.0,
+    "vwma20": 1545.6245,
+    "close": 1547.18,
+    "closeVsVwmaPct": 0.1
    },
    "sellTh": 69.5,
-   "candleTs": "2026-12-20T16:45:00Z",
+   "candleTs": "2026-12-20T17:00:00Z",
    "lastEvent": {
-    "type": "EXIT",
-    "price": 1567.33,
-    "ts": "2026-12-20T13:00:00Z"
+    "type": "ENTRY",
+    "price": 1547.18,
+    "ts": "2026-12-20T17:00:00Z"
    },
    "stale": false,
    "regime": "BEAR"
@@ -679,13 +679,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 48.8,
-    "vwma20": 66.2212,
-    "close": 66.033,
-    "closeVsVwmaPct": -0.28
+    "rsi": 54.7,
+    "vwma20": 66.2242,
+    "close": 66.295,
+    "closeVsVwmaPct": 0.11
    },
    "sellTh": 63.9,
-   "candleTs": "2026-12-20T16:45:00Z",
+   "candleTs": "2026-12-20T17:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 66.747,
