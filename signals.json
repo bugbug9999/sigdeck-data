@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T15:33:13Z",
+ "generatedAt": "2026-12-24T15:48:43Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -7,13 +7,13 @@
    "tf": "15m",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 74.9,
-    "vwma20": 140.093,
-    "close": 142.57000732421875,
-    "closeVsVwmaPct": 1.77
+    "rsi": 70.2,
+    "vwma20": 140.2614,
+    "close": 142.1300048828125,
+    "closeVsVwmaPct": 1.33
    },
    "sellTh": 66.1,
-   "candleTs": "2026-12-24T15:15:00Z",
+   "candleTs": "2026-12-24T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 137.8300018310547,
@@ -91,13 +91,13 @@
    "tf": "15m",
    "state": "LONG",
    "indicators": {
-    "rsi": 61.9,
-    "vwma20": 394.0974,
-    "close": 395.139892578125,
-    "closeVsVwmaPct": 0.26
+    "rsi": 55.9,
+    "vwma20": 394.1832,
+    "close": 394.2898864746094,
+    "closeVsVwmaPct": 0.03
    },
    "sellTh": 69.1,
-   "candleTs": "2026-12-24T15:15:00Z",
+   "candleTs": "2026-12-24T15:30:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 391.010009765625,
@@ -175,13 +175,13 @@
    "tf": "15m",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 72.5,
-    "vwma20": 342.746,
-    "close": 344.5950012207031,
-    "closeVsVwmaPct": 0.54
+    "rsi": 73.3,
+    "vwma20": 342.8526,
+    "close": 344.7250061035156,
+    "closeVsVwmaPct": 0.55
    },
    "sellTh": 64.8,
-   "candleTs": "2026-12-24T15:15:00Z",
+   "candleTs": "2026-12-24T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 328.9849853515625,
@@ -257,15 +257,15 @@
    "symbol": "MSFT",
    "market": "US",
    "tf": "15m",
-   "state": "NEUTRAL",
+   "state": "CAUTION",
    "indicators": {
-    "rsi": 69.0,
-    "vwma20": 460.3953,
-    "close": 463.8900146484375,
-    "closeVsVwmaPct": 0.76
+    "rsi": 70.4,
+    "vwma20": 460.6776,
+    "close": 464.42999267578125,
+    "closeVsVwmaPct": 0.81
    },
-   "sellTh": 66.8,
-   "candleTs": "2026-12-24T15:15:00Z",
+   "sellTh": 67.1,
+   "candleTs": "2026-12-24T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 435.57000732421875,
@@ -343,13 +343,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 62.6,
-    "vwma20": 735.2236,
-    "close": 738.4500122070312,
-    "closeVsVwmaPct": 0.44
+    "rsi": 64.6,
+    "vwma20": 735.6628,
+    "close": 739.7899780273438,
+    "closeVsVwmaPct": 0.56
    },
    "sellTh": 69.3,
-   "candleTs": "2026-12-24T15:15:00Z",
+   "candleTs": "2026-12-24T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 743.1699829101562,
@@ -427,13 +427,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 54.0,
-    "vwma20": 207.9666,
-    "close": 207.8699951171875,
-    "closeVsVwmaPct": -0.05
+    "rsi": 60.6,
+    "vwma20": 207.9961,
+    "close": 208.6999969482422,
+    "closeVsVwmaPct": 0.34
    },
    "sellTh": 69.6,
-   "candleTs": "2026-12-24T15:15:00Z",
+   "candleTs": "2026-12-24T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 189.25999450683594,
@@ -509,15 +509,15 @@
    "symbol": "BTCUSDT",
    "market": "COIN",
    "tf": "15m",
-   "state": "CAUTION",
+   "state": "NEUTRAL",
    "indicators": {
-    "rsi": 73.5,
-    "vwma20": 48945.9866,
-    "close": 49539.5,
-    "closeVsVwmaPct": 1.21
+    "rsi": 66.7,
+    "vwma20": 48985.1853,
+    "close": 49317.5,
+    "closeVsVwmaPct": 0.68
    },
-   "sellTh": 66.1,
-   "candleTs": "2026-12-24T15:15:00Z",
+   "sellTh": 66.2,
+   "candleTs": "2026-12-24T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 47423.0,
@@ -593,15 +593,15 @@
    "symbol": "ETHUSDT",
    "market": "COIN",
    "tf": "15m",
-   "state": "CAUTION",
+   "state": "NEUTRAL",
    "indicators": {
-    "rsi": 70.1,
-    "vwma20": 1579.1124,
-    "close": 1593.76,
-    "closeVsVwmaPct": 0.93
+    "rsi": 56.7,
+    "vwma20": 1579.2534,
+    "close": 1578.73,
+    "closeVsVwmaPct": -0.03
    },
    "sellTh": 66.8,
-   "candleTs": "2026-12-24T15:15:00Z",
+   "candleTs": "2026-12-24T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1533.01,
@@ -679,13 +679,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 52.9,
-    "vwma20": 69.2771,
-    "close": 69.374,
-    "closeVsVwmaPct": 0.14
+    "rsi": 47.9,
+    "vwma20": 69.2513,
+    "close": 69.108,
+    "closeVsVwmaPct": -0.21
    },
    "sellTh": 64.7,
-   "candleTs": "2026-12-24T15:15:00Z",
+   "candleTs": "2026-12-24T15:30:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 67.971,
