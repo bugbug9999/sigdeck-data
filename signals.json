@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:45:27Z",
+ "generatedAt": "2026-12-25T14:00:57Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -511,13 +511,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 37.8,
-    "vwma20": 50056.541,
-    "close": 49599.6,
-    "closeVsVwmaPct": -0.91
+    "rsi": 43.0,
+    "vwma20": 50042.3392,
+    "close": 49740.0,
+    "closeVsVwmaPct": -0.6
    },
    "sellTh": 67.3,
-   "candleTs": "2026-12-25T13:30:00Z",
+   "candleTs": "2026-12-25T13:45:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 50236.5,
@@ -530,15 +530,15 @@
    "symbol": "BTCUSDT",
    "market": "COIN",
    "tf": "1h",
-   "state": "CAUTION",
+   "state": "NEUTRAL",
    "indicators": {
-    "rsi": 70.7,
-    "vwma20": 49439.8,
-    "close": 50245.1,
-    "closeVsVwmaPct": 1.63
+    "rsi": 58.0,
+    "vwma20": 49468.7733,
+    "close": 49740.0,
+    "closeVsVwmaPct": 0.55
    },
    "sellTh": 63.8,
-   "candleTs": "2026-12-25T12:00:00Z",
+   "candleTs": "2026-12-25T13:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 47038.7,
@@ -595,13 +595,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 40.0,
-    "vwma20": 1599.9492,
-    "close": 1583.82,
-    "closeVsVwmaPct": -1.01
+    "rsi": 45.1,
+    "vwma20": 1599.7656,
+    "close": 1588.54,
+    "closeVsVwmaPct": -0.7
    },
    "sellTh": 67.2,
-   "candleTs": "2026-12-25T13:30:00Z",
+   "candleTs": "2026-12-25T13:45:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1581.54,
@@ -614,15 +614,15 @@
    "symbol": "ETHUSDT",
    "market": "COIN",
    "tf": "1h",
-   "state": "CAUTION",
+   "state": "NEUTRAL",
    "indicators": {
-    "rsi": 71.9,
-    "vwma20": 1571.0088,
-    "close": 1607.68,
-    "closeVsVwmaPct": 2.33
+    "rsi": 58.2,
+    "vwma20": 1573.0862,
+    "close": 1588.54,
+    "closeVsVwmaPct": 0.98
    },
-   "sellTh": 65.1,
-   "candleTs": "2026-12-25T12:00:00Z",
+   "sellTh": 65.2,
+   "candleTs": "2026-12-25T13:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1524.84,
@@ -679,20 +679,20 @@
    "tf": "15m",
    "state": "ARMED",
    "indicators": {
-    "rsi": 37.0,
-    "vwma20": 69.6896,
-    "close": 69.23,
-    "closeVsVwmaPct": -0.66
+    "rsi": 41.3,
+    "vwma20": 69.6505,
+    "close": 69.396,
+    "closeVsVwmaPct": -0.37
    },
    "sellTh": 64.9,
-   "candleTs": "2026-12-25T13:30:00Z",
+   "candleTs": "2026-12-25T13:45:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 69.707,
     "ts": "2026-12-24T22:00:00Z"
    },
    "stale": false,
-   "regime": null
+   "regime": "BEAR"
   },
   {
    "symbol": "HYPEUSDT",
@@ -700,20 +700,20 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 51.9,
-    "vwma20": 69.7655,
-    "close": 69.808,
-    "closeVsVwmaPct": 0.06
+    "rsi": 46.2,
+    "vwma20": 69.7676,
+    "close": 69.396,
+    "closeVsVwmaPct": -0.53
    },
-   "sellTh": 62.8,
-   "candleTs": "2026-12-25T12:00:00Z",
+   "sellTh": 62.7,
+   "candleTs": "2026-12-25T13:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 60.985,
     "ts": "2026-12-13T04:00:00Z"
    },
    "stale": false,
-   "regime": null
+   "regime": "BEAR"
   },
   {
    "symbol": "HYPEUSDT",
@@ -734,18 +734,31 @@
     "ts": "2026-12-15T16:00:00Z"
    },
    "stale": false,
-   "regime": null
-  }
- ],
- "errors": [
+   "regime": "BEAR"
+  },
   {
    "symbol": "HYPEUSDT",
+   "market": "COIN",
    "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "bybit 10006 Too many visits. Exceeded the API Rate Limit.",
-   "at": "2026-12-25T13:45:26Z"
+   "state": "LONG",
+   "indicators": {
+    "rsi": 60.2,
+    "vwma20": 62.6891,
+    "close": 70.318,
+    "closeVsVwmaPct": 12.17
+   },
+   "sellTh": 66.4,
+   "candleTs": "2026-12-24T00:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 65.913,
+    "ts": "2026-11-29T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
   }
  ],
+ "errors": [],
  "regimes": {
   "NVDA": "BEAR",
   "TSLA": "BULL",
@@ -754,6 +767,7 @@
   "META": "BULL",
   "PLTR": "BULL",
   "BTCUSDT": "BEAR",
-  "ETHUSDT": "BEAR"
+  "ETHUSDT": "BEAR",
+  "HYPEUSDT": "BEAR"
  }
 }
