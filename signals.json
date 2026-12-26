@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:01:02Z",
+ "generatedAt": "2026-12-26T21:16:32Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -511,13 +511,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 51.5,
-    "vwma20": 49457.694,
-    "close": 49425.7,
-    "closeVsVwmaPct": -0.06
+    "rsi": 48.8,
+    "vwma20": 49461.4713,
+    "close": 49388.9,
+    "closeVsVwmaPct": -0.15
    },
    "sellTh": 65.8,
-   "candleTs": "2026-12-26T20:45:00Z",
+   "candleTs": "2026-12-26T21:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 49616.6,
@@ -550,6 +550,27 @@
   {
    "symbol": "BTCUSDT",
    "market": "COIN",
+   "tf": "4h",
+   "state": "NEUTRAL",
+   "indicators": {
+    "rsi": 59.4,
+    "vwma20": 48779.2482,
+    "close": 49480.1,
+    "closeVsVwmaPct": 1.44
+   },
+   "sellTh": 58.8,
+   "candleTs": "2026-12-26T16:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 46914.1,
+    "ts": "2026-12-19T00:00:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "market": "COIN",
    "tf": "1D",
    "state": "LONG",
    "indicators": {
@@ -574,13 +595,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 53.4,
-    "vwma20": 1579.7163,
-    "close": 1579.29,
-    "closeVsVwmaPct": -0.03
+    "rsi": 47.6,
+    "vwma20": 1579.8912,
+    "close": 1576.42,
+    "closeVsVwmaPct": -0.22
    },
    "sellTh": 63.9,
-   "candleTs": "2026-12-26T20:45:00Z",
+   "candleTs": "2026-12-26T21:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1578.5,
@@ -658,13 +679,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 47.3,
-    "vwma20": 69.9355,
-    "close": 69.735,
-    "closeVsVwmaPct": -0.29
+    "rsi": 49.2,
+    "vwma20": 69.9379,
+    "close": 69.785,
+    "closeVsVwmaPct": -0.22
    },
-   "sellTh": 64.7,
-   "candleTs": "2026-12-26T20:45:00Z",
+   "sellTh": 64.6,
+   "candleTs": "2026-12-26T21:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 69.81,
@@ -737,15 +758,7 @@
    "regime": "BEAR"
   }
  ],
- "errors": [
-  {
-   "symbol": "BTCUSDT",
-   "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "bybit 10006 Too many visits. Exceeded the API Rate Limit.",
-   "at": "2026-12-26T21:00:57Z"
-  }
- ],
+ "errors": [],
  "regimes": {
   "NVDA": "BEAR",
   "TSLA": "BULL",
