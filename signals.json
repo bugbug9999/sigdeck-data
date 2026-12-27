@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:11:24Z",
+ "generatedAt": "2026-12-27T16:26:53Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -511,13 +511,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 57.0,
-    "vwma20": 49733.0271,
-    "close": 49917.5,
-    "closeVsVwmaPct": 0.37
+    "rsi": 59.2,
+    "vwma20": 49738.3707,
+    "close": 49980.9,
+    "closeVsVwmaPct": 0.49
    },
    "sellTh": 67.5,
-   "candleTs": "2026-12-27T15:45:00Z",
+   "candleTs": "2026-12-27T16:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 49616.6,
@@ -595,13 +595,13 @@
    "tf": "15m",
    "state": "LONG",
    "indicators": {
-    "rsi": 58.2,
-    "vwma20": 1588.3034,
-    "close": 1598.49,
-    "closeVsVwmaPct": 0.64
+    "rsi": 58.8,
+    "vwma20": 1588.46,
+    "close": 1599.07,
+    "closeVsVwmaPct": 0.67
    },
    "sellTh": 64.6,
-   "candleTs": "2026-12-27T15:45:00Z",
+   "candleTs": "2026-12-27T16:00:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 1593.0,
@@ -677,19 +677,19 @@
    "symbol": "HYPEUSDT",
    "market": "COIN",
    "tf": "15m",
-   "state": "LONG",
+   "state": "NEUTRAL",
    "indicators": {
-    "rsi": 62.1,
-    "vwma20": 69.1552,
-    "close": 69.589,
-    "closeVsVwmaPct": 0.63
+    "rsi": 65.0,
+    "vwma20": 69.1862,
+    "close": 69.701,
+    "closeVsVwmaPct": 0.74
    },
    "sellTh": 64.0,
-   "candleTs": "2026-12-27T15:45:00Z",
+   "candleTs": "2026-12-27T16:00:00Z",
    "lastEvent": {
-    "type": "ENTRY",
-    "price": 69.51,
-    "ts": "2026-12-26T23:45:00Z"
+    "type": "EXIT",
+    "price": 69.701,
+    "ts": "2026-12-27T16:00:00Z"
    },
    "stale": false,
    "regime": "BEAR"
