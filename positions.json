@@ -1,11 +1,11 @@
 {
- "fetchedAt": "2026-12-28T08:43:27Z",
+ "fetchedAt": "2026-12-28T08:58:59Z",
  "positions": [],
  "totals": {
   "uPnl": 0
  },
  "equity": {
-  "totalEquity": 216686.37,
+  "totalEquity": 216927.93,
   "usdtBalance": 30.91,
   "usdtEquity": 30.91
  },
@@ -28,9 +28,17 @@
  "error": null,
  "aiSim": {
   "startCapital": 10000.0,
-  "equity": 4522.49,
-  "pnlPct": -54.78,
-  "positions": [],
-  "asOf": "2026-12-28T08:43:27Z"
+  "equity": 4493.93,
+  "pnlPct": -55.06,
+  "positions": [
+   {
+    "symbol": "BTCUSDT",
+    "side": "LONG",
+    "lev": 3.0,
+    "entryPx": 48272.9,
+    "uPnl": -26.25
+   }
+  ],
+  "asOf": "2026-12-28T08:58:59Z"
  }
 }
