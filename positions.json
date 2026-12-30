@@ -1,31 +1,8 @@
 {
- "fetchedAt": "2026-12-30T04:36:45Z",
+ "fetchedAt": "2026-12-30T04:52:24Z",
  "positions": [],
- "totals": {
-  "uPnl": 0
- },
- "equity": {
-  "totalEquity": 215735.08,
-  "usdtBalance": 30.91,
-  "usdtEquity": 30.91
- },
- "stats": {
-  "d7": {
-   "trades": 0,
-   "wins": 0,
-   "winRate": null,
-   "pnl": 0
-  },
-  "d30": {
-   "trades": 0,
-   "wins": 0,
-   "winRate": null,
-   "pnl": 0
-  }
- },
- "recentClosed": [],
- "realTrades": {},
- "error": null,
+ "totals": {},
+ "error": "Unmatched IP, please check your API key's bound IP addresses.",
  "aiSim": {
   "startCapital": 10000.0,
   "equity": 4564.36,
@@ -39,6 +16,6 @@
     "uPnl": -35.01
    }
   ],
-  "asOf": "2026-12-30T04:36:45Z"
+  "asOf": "2026-12-30T04:52:24Z"
  }
 }
