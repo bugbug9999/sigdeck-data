@@ -1,90 +1,6 @@
 {
- "generatedAt": "2026-12-31T11:46:15Z",
+ "generatedAt": "2026-12-31T12:02:35Z",
  "signals": [
-  {
-   "symbol": "NVDA",
-   "market": "US",
-   "tf": "15m",
-   "state": "LONG",
-   "indicators": {
-    "rsi": 44.6,
-    "vwma20": 136.4537,
-    "close": 136.6699981689453,
-    "closeVsVwmaPct": 0.16
-   },
-   "sellTh": 66.4,
-   "candleTs": "2026-12-30T21:00:00Z",
-   "lastEvent": {
-    "type": "ENTRY",
-    "price": 140.11000061035156,
-    "ts": "2026-12-29T21:00:00Z"
-   },
-   "stale": true,
-   "regime": "BEAR"
-  },
-  {
-   "symbol": "NVDA",
-   "market": "US",
-   "tf": "1h",
-   "state": "ARMED",
-   "indicators": {
-    "rsi": 40.3,
-    "vwma20": 139.2783,
-    "close": 136.6699981689453,
-    "closeVsVwmaPct": -1.87
-   },
-   "sellTh": 65.0,
-   "candleTs": "2026-12-30T21:00:00Z",
-   "lastEvent": {
-    "type": "EXIT",
-    "price": 132.88999938964844,
-    "ts": "2026-12-17T14:30:00Z"
-   },
-   "stale": true,
-   "regime": "BEAR"
-  },
-  {
-   "symbol": "NVDA",
-   "market": "US",
-   "tf": "4h",
-   "state": "LONG",
-   "indicators": {
-    "rsi": 48.2,
-    "vwma20": 135.7114,
-    "close": 136.6699981689453,
-    "closeVsVwmaPct": 0.71
-   },
-   "sellTh": 65.0,
-   "candleTs": "2026-12-30T18:30:00Z",
-   "lastEvent": {
-    "type": "ENTRY",
-    "price": 217.55499267578125,
-    "ts": "2026-10-27T13:30:00Z"
-   },
-   "stale": true,
-   "regime": "BEAR"
-  },
-  {
-   "symbol": "NVDA",
-   "market": "US",
-   "tf": "1D",
-   "state": "LONG",
-   "indicators": {
-    "rsi": 46.2,
-    "vwma20": 135.7756,
-    "close": 140.11000061035156,
-    "closeVsVwmaPct": 3.19
-   },
-   "sellTh": 65.0,
-   "candleTs": "2026-12-29T14:30:00Z",
-   "lastEvent": {
-    "type": "ENTRY",
-    "price": 141.22000122070312,
-    "ts": "2026-12-18T14:30:00Z"
-   },
-   "stale": false,
-   "regime": "BEAR"
-  },
   {
    "symbol": "TSLA",
    "market": "US",
@@ -511,13 +427,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 53.6,
-    "vwma20": 50984.4229,
-    "close": 51075.8,
-    "closeVsVwmaPct": 0.18
+    "rsi": 52.8,
+    "vwma20": 50987.7722,
+    "close": 51049.4,
+    "closeVsVwmaPct": 0.12
    },
-   "sellTh": 65.9,
-   "candleTs": "2026-12-31T11:30:00Z",
+   "sellTh": 65.8,
+   "candleTs": "2026-12-31T11:45:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 49004.0,
@@ -532,13 +448,13 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 64.2,
-    "vwma20": 50119.7481,
-    "close": 50881.9,
-    "closeVsVwmaPct": 1.52
+    "rsi": 66.1,
+    "vwma20": 50213.1524,
+    "close": 51049.4,
+    "closeVsVwmaPct": 1.67
    },
    "sellTh": 64.5,
-   "candleTs": "2026-12-31T10:00:00Z",
+   "candleTs": "2026-12-31T11:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 49103.9,
@@ -553,13 +469,13 @@
    "tf": "4h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 68.8,
-    "vwma20": 48957.5505,
-    "close": 51246.8,
-    "closeVsVwmaPct": 4.68
+    "rsi": 66.6,
+    "vwma20": 49045.2534,
+    "close": 51049.4,
+    "closeVsVwmaPct": 4.09
    },
    "sellTh": 59.5,
-   "candleTs": "2026-12-31T04:00:00Z",
+   "candleTs": "2026-12-31T08:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 46914.1,
@@ -595,13 +511,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 54.7,
-    "vwma20": 1637.6828,
-    "close": 1641.3,
-    "closeVsVwmaPct": 0.22
+    "rsi": 55.0,
+    "vwma20": 1637.5136,
+    "close": 1641.56,
+    "closeVsVwmaPct": 0.25
    },
    "sellTh": 65.6,
-   "candleTs": "2026-12-31T11:30:00Z",
+   "candleTs": "2026-12-31T11:45:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1590.9,
@@ -616,13 +532,13 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 63.6,
-    "vwma20": 1611.0813,
-    "close": 1632.81,
-    "closeVsVwmaPct": 1.35
+    "rsi": 66.8,
+    "vwma20": 1614.7354,
+    "close": 1641.56,
+    "closeVsVwmaPct": 1.66
    },
    "sellTh": 65.8,
-   "candleTs": "2026-12-31T10:00:00Z",
+   "candleTs": "2026-12-31T11:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1574.72,
@@ -637,13 +553,13 @@
    "tf": "4h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 67.8,
-    "vwma20": 1568.6892,
-    "close": 1645.28,
-    "closeVsVwmaPct": 4.88
+    "rsi": 66.5,
+    "vwma20": 1571.4772,
+    "close": 1641.56,
+    "closeVsVwmaPct": 4.46
    },
    "sellTh": 58.9,
-   "candleTs": "2026-12-31T04:00:00Z",
+   "candleTs": "2026-12-31T08:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1466.2,
@@ -677,15 +593,15 @@
    "symbol": "HYPEUSDT",
    "market": "COIN",
    "tf": "15m",
-   "state": "CAUTION",
+   "state": "NEUTRAL",
    "indicators": {
-    "rsi": 77.7,
-    "vwma20": 70.4022,
-    "close": 71.717,
-    "closeVsVwmaPct": 1.87
+    "rsi": 69.0,
+    "vwma20": 70.4783,
+    "close": 71.335,
+    "closeVsVwmaPct": 1.22
    },
    "sellTh": 63.5,
-   "candleTs": "2026-12-31T11:30:00Z",
+   "candleTs": "2026-12-31T11:45:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 65.653,
@@ -700,13 +616,13 @@
    "tf": "1h",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 76.1,
-    "vwma20": 67.8121,
-    "close": 70.946,
-    "closeVsVwmaPct": 4.62
+    "rsi": 77.5,
+    "vwma20": 68.2078,
+    "close": 71.335,
+    "closeVsVwmaPct": 4.58
    },
    "sellTh": 61.5,
-   "candleTs": "2026-12-31T10:00:00Z",
+   "candleTs": "2026-12-31T11:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 67.575,
@@ -721,13 +637,13 @@
    "tf": "4h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 62.0,
-    "vwma20": 66.462,
-    "close": 69.922,
-    "closeVsVwmaPct": 5.21
+    "rsi": 66.4,
+    "vwma20": 66.6193,
+    "close": 71.335,
+    "closeVsVwmaPct": 7.08
    },
    "sellTh": 61.6,
-   "candleTs": "2026-12-31T04:00:00Z",
+   "candleTs": "2026-12-31T08:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 69.922,
@@ -758,9 +674,37 @@
    "regime": "BEAR"
   }
  ],
- "errors": [],
+ "errors": [
+  {
+   "symbol": "NVDA",
+   "tf": "15m",
+   "code": "FETCH_FAIL",
+   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "at": "2026-12-31T12:01:25Z"
+  },
+  {
+   "symbol": "NVDA",
+   "tf": "1h",
+   "code": "FETCH_FAIL",
+   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "at": "2026-12-31T12:01:30Z"
+  },
+  {
+   "symbol": "NVDA",
+   "tf": "4h",
+   "code": "FETCH_FAIL",
+   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "at": "2026-12-31T12:01:35Z"
+  },
+  {
+   "symbol": "NVDA",
+   "tf": "1D",
+   "code": "FETCH_FAIL",
+   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "at": "2026-12-31T12:01:40Z"
+  }
+ ],
  "regimes": {
-  "NVDA": "BEAR",
   "TSLA": "BULL",
   "AAPL": "BULL",
   "MSFT": "BULL",
