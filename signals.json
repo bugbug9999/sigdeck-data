@@ -1,6 +1,90 @@
 {
- "generatedAt": "2026-12-31T12:02:35Z",
+ "generatedAt": "2026-12-31T12:18:17Z",
  "signals": [
+  {
+   "symbol": "NVDA",
+   "market": "US",
+   "tf": "15m",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 44.6,
+    "vwma20": 136.4537,
+    "close": 136.6699981689453,
+    "closeVsVwmaPct": 0.16
+   },
+   "sellTh": 66.4,
+   "candleTs": "2026-12-30T21:00:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 140.11000061035156,
+    "ts": "2026-12-29T21:00:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "NVDA",
+   "market": "US",
+   "tf": "1h",
+   "state": "ARMED",
+   "indicators": {
+    "rsi": 40.3,
+    "vwma20": 139.2783,
+    "close": 136.6699981689453,
+    "closeVsVwmaPct": -1.87
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-30T21:00:00Z",
+   "lastEvent": {
+    "type": "EXIT",
+    "price": 132.88999938964844,
+    "ts": "2026-12-17T14:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "NVDA",
+   "market": "US",
+   "tf": "4h",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 48.2,
+    "vwma20": 135.7114,
+    "close": 136.6699981689453,
+    "closeVsVwmaPct": 0.71
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-30T18:30:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 217.55499267578125,
+    "ts": "2026-10-27T13:30:00Z"
+   },
+   "stale": true,
+   "regime": "BEAR"
+  },
+  {
+   "symbol": "NVDA",
+   "market": "US",
+   "tf": "1D",
+   "state": "LONG",
+   "indicators": {
+    "rsi": 46.2,
+    "vwma20": 135.7756,
+    "close": 140.11000061035156,
+    "closeVsVwmaPct": 3.19
+   },
+   "sellTh": 65.0,
+   "candleTs": "2026-12-29T14:30:00Z",
+   "lastEvent": {
+    "type": "ENTRY",
+    "price": 141.22000122070312,
+    "ts": "2026-12-18T14:30:00Z"
+   },
+   "stale": false,
+   "regime": "BEAR"
+  },
   {
    "symbol": "TSLA",
    "market": "US",
@@ -427,13 +511,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 52.8,
-    "vwma20": 50987.7722,
-    "close": 51049.4,
-    "closeVsVwmaPct": 0.12
+    "rsi": 50.9,
+    "vwma20": 50998.111,
+    "close": 50994.3,
+    "closeVsVwmaPct": -0.01
    },
    "sellTh": 65.8,
-   "candleTs": "2026-12-31T11:45:00Z",
+   "candleTs": "2026-12-31T12:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 49004.0,
@@ -511,13 +595,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 55.0,
-    "vwma20": 1637.5136,
-    "close": 1641.56,
-    "closeVsVwmaPct": 0.25
+    "rsi": 50.5,
+    "vwma20": 1637.3658,
+    "close": 1637.7,
+    "closeVsVwmaPct": 0.02
    },
    "sellTh": 65.6,
-   "candleTs": "2026-12-31T11:45:00Z",
+   "candleTs": "2026-12-31T12:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1590.9,
@@ -595,13 +679,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 69.0,
-    "vwma20": 70.4783,
-    "close": 71.335,
-    "closeVsVwmaPct": 1.22
+    "rsi": 69.3,
+    "vwma20": 70.5579,
+    "close": 71.37,
+    "closeVsVwmaPct": 1.15
    },
-   "sellTh": 63.5,
-   "candleTs": "2026-12-31T11:45:00Z",
+   "sellTh": 63.6,
+   "candleTs": "2026-12-31T12:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 65.653,
@@ -674,37 +758,9 @@
    "regime": "BEAR"
   }
  ],
- "errors": [
-  {
-   "symbol": "NVDA",
-   "tf": "15m",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-31T12:01:25Z"
-  },
-  {
-   "symbol": "NVDA",
-   "tf": "1h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-31T12:01:30Z"
-  },
-  {
-   "symbol": "NVDA",
-   "tf": "4h",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-31T12:01:35Z"
-  },
-  {
-   "symbol": "NVDA",
-   "tf": "1D",
-   "code": "FETCH_FAIL",
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-31T12:01:40Z"
-  }
- ],
+ "errors": [],
  "regimes": {
+  "NVDA": "BEAR",
   "TSLA": "BULL",
   "AAPL": "BULL",
   "MSFT": "BULL",
