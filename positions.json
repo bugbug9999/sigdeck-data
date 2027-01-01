@@ -1,35 +1,35 @@
 {
- "fetchedAt": "2027-01-01T09:50:02Z",
+ "fetchedAt": "2027-01-01T10:05:35Z",
  "positions": [],
  "totals": {},
  "error": "Unmatched IP, please check your API key's bound IP addresses.",
  "aiSim": {
   "startCapital": 10000.0,
-  "equity": 5056.53,
-  "pnlPct": -49.43,
+  "equity": 5135.15,
+  "pnlPct": -48.65,
   "positions": [
    {
     "symbol": "HYPEUSDT",
     "side": "LONG",
     "lev": 3.0,
     "entryPx": 70.384,
-    "uPnl": 2.77
+    "uPnl": 45.5
    },
    {
     "symbol": "BTCUSDT",
     "side": "LONG",
     "lev": 3.0,
     "entryPx": 49265.3,
-    "uPnl": 9.89
+    "uPnl": 20.26
    },
    {
     "symbol": "ETHUSDT",
     "side": "LONG",
     "lev": 2.5,
     "entryPx": 1590.29,
-    "uPnl": 24.18
+    "uPnl": 49.7
    }
   ],
-  "asOf": "2027-01-01T09:50:02Z"
+  "asOf": "2027-01-01T10:05:35Z"
  }
 }
