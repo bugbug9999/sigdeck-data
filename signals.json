@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T13:28:07Z",
+ "generatedAt": "2027-01-01T13:43:38Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -511,13 +511,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 54.9,
-    "vwma20": 49469.8146,
-    "close": 49497.1,
-    "closeVsVwmaPct": 0.06
+    "rsi": 53.7,
+    "vwma20": 49476.1201,
+    "close": 49481.5,
+    "closeVsVwmaPct": 0.01
    },
    "sellTh": 63.2,
-   "candleTs": "2027-01-01T13:00:00Z",
+   "candleTs": "2027-01-01T13:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 49476.6,
@@ -593,15 +593,15 @@
    "symbol": "ETHUSDT",
    "market": "COIN",
    "tf": "15m",
-   "state": "NEUTRAL",
+   "state": "CAUTION",
    "indicators": {
-    "rsi": 65.6,
-    "vwma20": 1613.0213,
-    "close": 1618.42,
-    "closeVsVwmaPct": 0.33
+    "rsi": 70.5,
+    "vwma20": 1614.2159,
+    "close": 1623.06,
+    "closeVsVwmaPct": 0.55
    },
-   "sellTh": 64.7,
-   "candleTs": "2027-01-01T13:00:00Z",
+   "sellTh": 64.9,
+   "candleTs": "2027-01-01T13:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1605.42,
@@ -679,20 +679,20 @@
    "tf": "15m",
    "state": "CAUTION",
    "indicators": {
-    "rsi": 70.1,
-    "vwma20": 71.5374,
-    "close": 72.318,
-    "closeVsVwmaPct": 1.09
+    "rsi": 74.1,
+    "vwma20": 71.7482,
+    "close": 72.737,
+    "closeVsVwmaPct": 1.38
    },
-   "sellTh": 64.1,
-   "candleTs": "2027-01-01T13:00:00Z",
+   "sellTh": 64.4,
+   "candleTs": "2027-01-01T13:15:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 71.512,
     "ts": "2026-12-31T21:15:00Z"
    },
    "stale": false,
-   "regime": "BEAR"
+   "regime": "BULL"
   },
   {
    "symbol": "HYPEUSDT",
@@ -713,7 +713,7 @@
     "ts": "2026-12-31T00:00:00Z"
    },
    "stale": false,
-   "regime": "BEAR"
+   "regime": "BULL"
   },
   {
    "symbol": "HYPEUSDT",
@@ -734,7 +734,7 @@
     "ts": "2026-12-31T04:00:00Z"
    },
    "stale": false,
-   "regime": "BEAR"
+   "regime": "BULL"
   },
   {
    "symbol": "HYPEUSDT",
@@ -755,7 +755,7 @@
     "ts": "2026-11-29T00:00:00Z"
    },
    "stale": false,
-   "regime": "BEAR"
+   "regime": "BULL"
   }
  ],
  "errors": [],
@@ -768,6 +768,6 @@
   "PLTR": "BULL",
   "BTCUSDT": "BEAR",
   "ETHUSDT": "BEAR",
-  "HYPEUSDT": "BEAR"
+  "HYPEUSDT": "BULL"
  }
 }
