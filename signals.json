@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:45:41Z",
+ "generatedAt": "2027-01-01T08:01:12Z",
  "signals": [
   {
    "symbol": "NVDA",
@@ -508,58 +508,16 @@
   {
    "symbol": "BTCUSDT",
    "market": "COIN",
-   "tf": "15m",
-   "state": "LONG",
-   "indicators": {
-    "rsi": 54.6,
-    "vwma20": 49258.0286,
-    "close": 49327.4,
-    "closeVsVwmaPct": 0.14
-   },
-   "sellTh": 63.5,
-   "candleTs": "2027-01-01T07:30:00Z",
-   "lastEvent": {
-    "type": "ENTRY",
-    "price": 49259.3,
-    "ts": "2026-12-31T20:45:00Z"
-   },
-   "stale": false,
-   "regime": "BEAR"
-  },
-  {
-   "symbol": "BTCUSDT",
-   "market": "COIN",
-   "tf": "1h",
-   "state": "NEUTRAL",
-   "indicators": {
-    "rsi": 45.8,
-    "vwma20": 49603.6626,
-    "close": 49370.1,
-    "closeVsVwmaPct": -0.47
-   },
-   "sellTh": 64.6,
-   "candleTs": "2027-01-01T06:00:00Z",
-   "lastEvent": {
-    "type": "EXIT",
-    "price": 49103.9,
-    "ts": "2026-12-30T14:00:00Z"
-   },
-   "stale": false,
-   "regime": "BEAR"
-  },
-  {
-   "symbol": "BTCUSDT",
-   "market": "COIN",
    "tf": "4h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 50.0,
-    "vwma20": 49305.9203,
-    "close": 49205.5,
-    "closeVsVwmaPct": -0.2
+    "rsi": 51.6,
+    "vwma20": 49319.5718,
+    "close": 49392.3,
+    "closeVsVwmaPct": 0.15
    },
    "sellTh": 59.6,
-   "candleTs": "2027-01-01T00:00:00Z",
+   "candleTs": "2027-01-01T04:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 46914.1,
@@ -595,20 +553,20 @@
    "tf": "15m",
    "state": "LONG",
    "indicators": {
-    "rsi": 54.7,
-    "vwma20": 1596.1013,
-    "close": 1597.68,
-    "closeVsVwmaPct": 0.1
+    "rsi": 57.8,
+    "vwma20": 1596.3747,
+    "close": 1599.44,
+    "closeVsVwmaPct": 0.19
    },
    "sellTh": 65.5,
-   "candleTs": "2027-01-01T07:30:00Z",
+   "candleTs": "2027-01-01T07:45:00Z",
    "lastEvent": {
     "type": "ENTRY",
     "price": 1588.02,
     "ts": "2026-12-31T21:00:00Z"
    },
    "stale": false,
-   "regime": "BEAR"
+   "regime": null
   },
   {
    "symbol": "ETHUSDT",
@@ -616,20 +574,20 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 50.9,
-    "vwma20": 1602.1844,
-    "close": 1601.99,
-    "closeVsVwmaPct": -0.01
+    "rsi": 49.5,
+    "vwma20": 1600.7218,
+    "close": 1599.44,
+    "closeVsVwmaPct": -0.08
    },
    "sellTh": 65.8,
-   "candleTs": "2027-01-01T06:00:00Z",
+   "candleTs": "2027-01-01T07:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1574.72,
     "ts": "2026-12-30T05:00:00Z"
    },
    "stale": false,
-   "regime": "BEAR"
+   "regime": null
   },
   {
    "symbol": "ETHUSDT",
@@ -637,41 +595,20 @@
    "tf": "4h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 52.4,
-    "vwma20": 1585.1648,
-    "close": 1592.24,
-    "closeVsVwmaPct": 0.45
+    "rsi": 54.1,
+    "vwma20": 1586.0057,
+    "close": 1599.44,
+    "closeVsVwmaPct": 0.85
    },
    "sellTh": 59.0,
-   "candleTs": "2027-01-01T00:00:00Z",
+   "candleTs": "2027-01-01T04:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 1466.2,
     "ts": "2026-12-17T12:00:00Z"
    },
    "stale": false,
-   "regime": "BEAR"
-  },
-  {
-   "symbol": "ETHUSDT",
-   "market": "COIN",
-   "tf": "1D",
-   "state": "LONG",
-   "indicators": {
-    "rsi": 54.2,
-    "vwma20": 1507.2537,
-    "close": 1598.83,
-    "closeVsVwmaPct": 6.08
-   },
-   "sellTh": 64.8,
-   "candleTs": "2026-12-31T00:00:00Z",
-   "lastEvent": {
-    "type": "ENTRY",
-    "price": 2423.32,
-    "ts": "2026-11-04T00:00:00Z"
-   },
-   "stale": false,
-   "regime": "BEAR"
+   "regime": null
   },
   {
    "symbol": "HYPEUSDT",
@@ -679,13 +616,13 @@
    "tf": "15m",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 50.0,
-    "vwma20": 70.3484,
-    "close": 70.275,
-    "closeVsVwmaPct": -0.1
+    "rsi": 50.9,
+    "vwma20": 70.3215,
+    "close": 70.305,
+    "closeVsVwmaPct": -0.02
    },
    "sellTh": 63.4,
-   "candleTs": "2027-01-01T07:30:00Z",
+   "candleTs": "2027-01-01T07:45:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 71.512,
@@ -700,13 +637,13 @@
    "tf": "1h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 56.2,
-    "vwma20": 70.4387,
-    "close": 70.329,
-    "closeVsVwmaPct": -0.16
+    "rsi": 55.9,
+    "vwma20": 70.3511,
+    "close": 70.305,
+    "closeVsVwmaPct": -0.07
    },
    "sellTh": 62.2,
-   "candleTs": "2027-01-01T06:00:00Z",
+   "candleTs": "2027-01-01T07:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 67.575,
@@ -721,13 +658,13 @@
    "tf": "4h",
    "state": "NEUTRAL",
    "indicators": {
-    "rsi": 58.8,
-    "vwma20": 67.0773,
-    "close": 70.188,
-    "closeVsVwmaPct": 4.64
+    "rsi": 59.3,
+    "vwma20": 67.0725,
+    "close": 70.305,
+    "closeVsVwmaPct": 4.82
    },
    "sellTh": 61.8,
-   "candleTs": "2027-01-01T00:00:00Z",
+   "candleTs": "2027-01-01T04:00:00Z",
    "lastEvent": {
     "type": "EXIT",
     "price": 69.922,
@@ -758,7 +695,29 @@
    "regime": "BEAR"
   }
  ],
- "errors": [],
+ "errors": [
+  {
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "code": "FETCH_FAIL",
+   "detail": "bybit 10006 Too many visits. Exceeded the API Rate Limit.",
+   "at": "2027-01-01T08:01:06Z"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "code": "FETCH_FAIL",
+   "detail": "bybit 10006 Too many visits. Exceeded the API Rate Limit.",
+   "at": "2027-01-01T08:01:07Z"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "tf": "1D",
+   "code": "FETCH_FAIL",
+   "detail": "bybit 10006 Too many visits. Exceeded the API Rate Limit.",
+   "at": "2027-01-01T08:01:10Z"
+  }
+ ],
  "regimes": {
   "NVDA": "BEAR",
   "TSLA": "BULL",
@@ -767,7 +726,6 @@
   "META": "BULL",
   "PLTR": "BULL",
   "BTCUSDT": "BEAR",
-  "ETHUSDT": "BEAR",
   "HYPEUSDT": "BEAR"
  }
 }
